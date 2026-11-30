@@ -63,6 +63,8 @@ https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TurismoRDTV.do@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg" tvg-type="live" group-title="🇩🇴 República Dominicana | Viagem",Turismo RDTV [HD]
 https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="WIMNTV.pr@SD" tvg-logo="https://i.imgur.com/5ntmgEg.png" tvg-type="live" group-title="🇵🇷 Porto Rico | Viagem",WIMN-TV [FHD]
+https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
 #EXTINF:-1 tvg-id="VoyagesSaveurs.es@FR" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" tvg-type="live" group-title="🇫🇷 França | Viagem",Voyages & Saveurs [HD]
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 #EXTINF:-1 tvg-id="INTRAVEL.nl@Philippines" tvg-logo="https://cdn.uc.assets.prezly.com/394f887e-bb39-4228-b126-93914e375b13/-/preview/2000x2000/-/resize/1600/INTRAVEL_PortraitColor.png" tvg-type="live" group-title="🇫🇮 Finlândia | Viagem",InTravel [FHD]
@@ -73,6 +75,8 @@ https://m317.video-stream-hosting.de/gzSoftware-live/_definst_/smil:livestream.s
 http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="TravelMix.ro@SD" tvg-logo="https://i.imgur.com/4dMeEQO.png" tvg-type="live" group-title="🇷🇴 Romênia | Viagem",Travel Mix
 https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
+#EXTINF:-1 tvg-id="TravelMix4K.ro@SD" tvg-logo="https://i.imgur.com/Ga0bjZP.png" tvg-type="live" group-title="🇷🇴 Romênia | Viagem",Travel Mix 4K (576i)
+http://91.235.165.117:8001/play/a08c/index.m3u8
 #EXTINF:-1 tvg-id="Travelxp.in@4KCzechia" tvg-logo="https://i.imgur.com/HUWEnc5.png" tvg-type="live" group-title="🇮🇳 Índia | Viagem",Travelxp 4K Czechia
 http://88.212.7.14/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 tvg-id="Travelxp.in@Czechia" tvg-logo="https://i.imgur.com/HUWEnc5.png" tvg-type="live" group-title="🇮🇳 Índia | Viagem",Travelxp Czechia
@@ -81,6 +85,8 @@ http://88.212.7.14/live/travel_xp/index.m3u8
 http://stream.mcquack.net/451/index.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" tvg-type="live" group-title="🇨🇳 China | Viagem",Yichang Sanxia Travel & Life Channel
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-id="GlazamiTurista.ru@SD" tvg-logo="https://i.imgur.com/GXJKWdy.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",Glazami Turista [FHD]
+http://s7.merlive.am/glazamituristahd/index.m3u8
 #EXTINF:-1 tvg-id="GlazamiTurista.ru@SD" tvg-logo="https://i.imgur.com/GXJKWdy.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",Glazami Turista (576i)
 https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Moyastikhiya.ru@HD" tvg-logo="https://i.imgur.com/Sl8c9eB.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",Moya stikhiya HD [FHD]
@@ -98,6 +104,8 @@ http://31.148.48.15/RTG/index.m3u8
 http://stream.mcquack.net/164/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru@HD" tvg-logo="https://i.imgur.com/ZMKPAho.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",RTG TV HD [FHD] (fonte 2)
 http://46.53.200.153:7777/play/a00u/index.m3u8
+#EXTINF:-1 tvg-id="RTGTV.ru@HD" tvg-logo="https://i.imgur.com/ZMKPAho.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",RTG TV HD [FHD] (fonte 3)
+http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 tvg-id="TravelPlusAdventure.ru@SD" tvg-logo="https://i.imgur.com/AlpdXC4.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",Travel+Adventure [FHD]
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 #EXTINF:-1 tvg-id="TravelPlusAdventure.ru@HD" tvg-logo="https://i.imgur.com/AlpdXC4.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",Travel+Adventure HD [FHD]
@@ -108,21 +116,13 @@ http://77.232.131.211/TravelAdventureHD/index.m3u8
 http://178.134.1.158:8081/vkus/index.m3u8
 #EXTINF:-1 tvg-id="Teleputeshestviya.ru@SD" tvg-logo="https://i.imgur.com/eXJm1n3.png" tvg-type="live" group-title="🇷🇺 Rússia | Viagem",Телепутешествия [SD]
 http://31.148.48.15/Teleputeshestviya/index.m3u8
-#EXTINF:-1 tvg-id="GlobalTrekker.sg@SD" tvg-logo="https://i.imgur.com/5nlmJIw.png" tvg-type="live" group-title="🇸🇬 Singapura | Viagem",Global Trekker [HD]
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://proxy-v.rctiplus.id/live/web/globetrekker/index.m3u8
 #EXTINF:-1 tvg-id="BamBarBiaTV.ua@SD" tvg-logo="https://i.imgur.com/zdRvy87.png" tvg-type="live" group-title="🇺🇦 Ucrânia | Viagem",BamBarBia TV [HD]
 http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan [FHD]
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan [FHD] (fonte 2)
-http://116.90.120.149:8000/play/a0s8/index.m3u8
-#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan [FHD] (fonte 3)
-http://116.90.120.149:8000/play/a01t/index.m3u8
-#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan (fonte 4)
+#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan (fonte 2)
 http://103.86.135.164:9981/stream/channelid/2073419458?profile=pass&ticket=461AC76A96B0E3DC1FCFBFCF318709B61B2D3F5B
-#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan (fonte 5)
+#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-type="live" group-title="🇵🇰 Paquistão | Viagem",Discover Pakistan (fonte 3)
 http://103.86.135.164:9981/stream/channelid/2089283490?profile=pass&ticket=BB7D99860884A453E7DEA789EDFB5114621FEDED
 #EXTINF:-1 tvg-id="TravelTV.bg@SD" tvg-logo="https://i.imgur.com/5xllfed.png" tvg-type="live" group-title="🇧🇬 Bulgária | Viagem",Travel TV [SD]
 https://streamer103.neterra.tv/travel/live.m3u8
@@ -132,7 +132,9 @@ https://live.teleradiocom.tj/16/3m.m3u8
 https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
 #EXTINF:-1 tvg-id="MaldivesTV.mv@SD" tvg-logo="https://i.imgur.com/Zl2FmFC.png" tvg-type="live" group-title="🇲🇻 Maldives | Viagem",Maldives TV [HD]
 https://lana.psm.mv/live/mtv.m3u8
-#EXTINF:-1 tvg-id="TanzaniaSafariChannel.tz@SD" tvg-logo="https://i.imgur.com/fcLFYhn.png" tvg-type="live" group-title="🇹🇿 Tanzânia | Viagem",Tanzania Safari Channel [SD]
+#EXTINF:-1 tvg-id="TanzaniaSafariChannel.tz@SD" tvg-logo="https://i.imgur.com/fcLFYhn.png" tvg-type="live" group-title="🇹🇿 Tanzânia | Viagem",Tanzania Safari Channel [FHD]
+https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8
+#EXTINF:-1 tvg-id="TanzaniaSafariChannel.tz@SD" tvg-logo="https://i.imgur.com/fcLFYhn.png" tvg-type="live" group-title="🇹🇿 Tanzânia | Viagem",Tanzania Safari Channel [SD] (fonte 2)
 https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b8efff0016f3b67/index.m3u8
 #EXTINF:-1 tvg-id="JamaicaTravelChannel.jm@SD" tvg-logo="https://i.imgur.com/ewdPTh8.png" tvg-type="live" group-title="🇯🇲 Jamaica | Viagem",Jamaica Travel Channel [HD]
 https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8

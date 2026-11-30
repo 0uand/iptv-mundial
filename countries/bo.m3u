@@ -48,6 +48,8 @@ https://stv2.boliviaplay.com.bo/hls/stream.m3u8
 https://master.tucableip.com/ascontenido/index.m3u8
 #EXTINF:-1 tvg-id="AsiesmiPuebloTV.bo@SD" tvg-logo="https://canales.asplurtv.com/logo_asitv.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Asi es mi Pueblo TV [HD]
 http://190.181.61.93:8000/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="AsiesmiPuebloTV.bo@SD" tvg-logo="https://canales.asplurtv.com/logo_asitv.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Asi es mi Pueblo TV [HD] (fonte 2)
+https://edge.enhdtv.com/asiestv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",ATB La Paz
 https://stream.atb.com.bo/live/daniel/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",ATB La Paz [FHD] (fonte 2)
@@ -58,6 +60,8 @@ http://186.121.206.197/live/daniel/index.m3u8
 https://59d39900ebfb8.streamlock.net/Aynitv/Aynitv/playlist.m3u8
 #EXTINF:-1 tvg-id="AYNITV.bo@SD" tvg-logo="https://i.ibb.co/SPCkBR8/ayni-tv-bo.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",AYNI TV [FHD] (fonte 2)
 http://15.204.246.24:8080/AyniTVHD/index.m3u8
+#EXTINF:-1 tvg-id="AYNITV.bo@SD" tvg-logo="https://i.ibb.co/SPCkBR8/ayni-tv-bo.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",AYNI TV [FHD] (fonte 3)
+https://edge.enhdtv.com/aynitv/index.m3u8
 #EXTINF:-1 tvg-id="BoliviaTV.bo@SD" tvg-logo="https://i.imgur.com/tKLYYys.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Bolivia TV [HD]
 https://hls.tvabierta.net/hls/boliviatv.m3u8
 #EXTINF:-1 tvg-id="BoliviaTV.bo@SD" tvg-logo="https://i.imgur.com/tKLYYys.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Bolivia TV [FHD] (fonte 2)
@@ -120,7 +124,7 @@ https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
 https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
 #EXTINF:-1 tvg-id="Gigavision.bo@LaPaz" tvg-logo="https://i.imgur.com/fE3BkcT.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Gigavision La Paz [FHD]
 http://190.181.61.93:8000/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",GoGoPlayTV [HD]
+#EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",GoGoPlayTV [HD]
 http://190.181.61.93:8000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="ImperialTV.bo@SD" tvg-logo="https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Imperial TV [HD]
 https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8
@@ -142,9 +146,7 @@ http://158.172.155.130:8000/play/a0e6/index.m3u8
 http://15.204.246.24:8080/PATSD/index.m3u8
 #EXTINF:-1 tvg-id="PIMEDIATV.bo@SD" tvg-logo="https://pimediatv.weebly.com/uploads/1/2/8/7/12877343/published/pigran.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",PI MEDIA TV [FHD]
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
-#EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Plus TLT [HD]
-http://15.204.246.24:8080/PlusTLTHD/index.m3u8
-#EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Plus TLT [HD] (fonte 2)
+#EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Plus TLT [HD]
 http://190.181.61.93:8000/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="PTV.bo@SD" tvg-logo="https://i.imgur.com/vPvR7dX.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",PTV [HD]
 https://giatv.bozztv.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8
@@ -184,10 +186,14 @@ https://rtp.noxun.net/hls/stream.m3u8
 http://190.181.61.93:8000/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="SABCOVision.bo@SD" tvg-logo="https://i.imgur.com/1psliIs.jpeg" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",SABCO Vision [HD]
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
-#EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-logo="https://i.imgur.com/d1N2WzD.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Siglo XXI TV [SD]
+#EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-logo="https://i.imgur.com/d1N2WzD.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Siglo XXI TV [HD]
+https://edge.enhdtv.com/sigloxxi/index.m3u8
+#EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-logo="https://i.imgur.com/d1N2WzD.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Siglo XXI TV [SD] (fonte 2)
 http://190.181.61.93:8000/play/a00b/index.m3u8
 #EXTINF:-1 tvg-id="SolTV.bo@SD" tvg-logo="https://i.imgur.com/2m8PVpA.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Sol TV [HD]
 http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SolTV.bo@SD" tvg-logo="https://i.imgur.com/2m8PVpA.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Sol TV [HD] (fonte 2)
+https://edge.enhdtv.com/soltv/index.m3u8
 #EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-logo="https://i.imgur.com/8GzjELt.jpeg" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",SPC Canal 15 [HD]
 https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8
 #EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-logo="https://i.imgur.com/8GzjELt.jpeg" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",SPC Canal 15 [FHD] (fonte 2)
@@ -204,12 +210,8 @@ https://video01.kshost.com.br:4443/juan6318/juan6318/playlist.m3u8
 https://lbgo.bozztv.com/ssh101/ssh101/tele6/playlist.m3u8
 #EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-logo="https://i.imgur.com/p7tt72X.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",TELE 6 [FHD] (fonte 2)
 https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleFeBolivia.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Tele Fe Bolivia [HD]
-https://59d39900ebfb8.streamlock.net/telefehd/telefehd/playlist.m3u8
-#EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",TL Estrella [HD]
-https://59d39900ebfb8.streamlock.net/teleestrella/teleestrella/playlist.m3u8
-#EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",TL Estrella [HD] (fonte 2)
-http://190.181.61.93:8000/play/a004/index.m3u8
+#EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-logo="" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",TL Estrella [FHD]
+https://edge.enhdtv.com/teleestrella/index.m3u8
 #EXTINF:-1 tvg-id="TransMedia.bo@SD" tvg-logo="https://i.imgur.com/tAdxar9.jpeg" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",TransMedia [HD]
 https://edge.enhdtv.com/8064/index.m3u8
 #EXTINF:-1 tvg-id="TVCulturas.bo@SD" tvg-logo="https://comteco.com.bo/img/upload/canales/lBVfEh.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",TV Culturas [SD]
@@ -258,9 +260,11 @@ http://190.181.61.93:8000/play/a00h/index.m3u8
 https://alba-bo-bolivision-upptv.stream.mediatiquestream.com/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Vos TV [HD]
 https://59d39900ebfb8.streamlock.net/vostv/vostv/playlist.m3u8
-#EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Vos TV [HD] (fonte 2)
-http://15.204.246.24:8080/VOSTVHD/index.m3u8
+#EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Vos TV [FHD] (fonte 2)
+https://edge.enhdtv.com/vostv/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Vos TV [HD] (fonte 3)
+http://15.204.246.24:8080/VOSTVHD/index.m3u8
+#EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",Vos TV [HD] (fonte 4)
 http://190.181.61.93:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="XTOTV.bo@SD" tvg-logo="https://i.imgur.com/MLwLlWl.png" tvg-type="live" group-title="🇧🇴 Bolívia | Geral",XTOTV [FHD]
 #EXTVLCOPT:http-referrer=https://www.sccbolivia.com/

@@ -12,9 +12,9 @@ https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
 #EXTINF:-1 tvg-id="TNORadio.ve@SD" tvg-logo="https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png" tvg-type="live" group-title="🇻🇪 Venezuela | Música",TNO Radio [HD]
 https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8
 #EXTINF:-1 tvg-id="AbejalesTV.ve@HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800" tvg-type="live" group-title="🇻🇪 Venezuela | Entretenimento",AbejalesTV [HD]
-https://183.bozztv.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
+https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
 #EXTINF:-1 tvg-id="AbejalesTV.ve@HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800" tvg-type="live" group-title="🇻🇪 Venezuela | Entretenimento",AbejalesTV [HD] (fonte 2)
-https://streamtv.intervenhosting.net:3677/live/abejalestvlive.m3u8
+https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" tvg-type="live" group-title="🇻🇪 Venezuela | Entretenimento",Aguacate TV [FHD]
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="GuaroTV.ve@SD" tvg-logo="https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg" tvg-type="live" group-title="🇻🇪 Venezuela | Entretenimento",Guaro TV [HD]
@@ -47,6 +47,8 @@ https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 #EXTINF:-1 tvg-id="ShowVenTV.ve@SD" tvg-logo="https://i.imgur.com/AJIN8Dc.png" tvg-type="live" group-title="🇻🇪 Venezuela | Cultura",ShowVen TV [HD]
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
+#EXTINF:-1 tvg-id="ShowVenTV.ve@SD" tvg-logo="https://i.imgur.com/AJIN8Dc.png" tvg-type="live" group-title="🇻🇪 Venezuela | Cultura",ShowVen TV [SD] (fonte 2)
+http://200.59.191.177:8000/play/a0lf/index.m3u8
 #EXTINF:-1 tvg-id="Colombeia.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png" tvg-type="live" group-title="🇻🇪 Venezuela | Educação",Colombeia [SD]
 http://200.59.191.177:8000/play/a0la/index.m3u8
 #EXTINF:-1 tvg-id="Vive.ve@SD" tvg-logo="https://i.imgur.com/VEYhkDq.png" tvg-type="live" group-title="🇻🇪 Venezuela | Educação",Vive [SD]
@@ -74,12 +76,16 @@ https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
 https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
 #EXTINF:-1 tvg-id="CatatumboTV.ve@SD" tvg-logo="https://i.imgur.com/LBI2la0.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Catatumbo TV [SD]
 https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
+#EXTINF:-1 tvg-id="ConexionTV.ve@HD" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Conexion TV [FHD]
+https://stream.conexion.com.ve:3468/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="GlobalTV.ve@SD" tvg-logo="https://imgur.com/hzM9D9L.jpg" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",GlobalTV [SD]
 https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8
 #EXTINF:-1 tvg-id="Globovision.ve@SD" tvg-logo="https://i.imgur.com/v6nRdxQ.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Globovision [HD]
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Globovision.ve@SD" tvg-logo="https://i.imgur.com/v6nRdxQ.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Globovision [SD] (fonte 2)
 http://181.78.8.199:8000/play/a09k/index.m3u8
+#EXTINF:-1 tvg-id="Globovision.ve@SD" tvg-logo="https://i.imgur.com/v6nRdxQ.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Globovision [SD] (fonte 3)
+http://200.59.191.177:8000/play/a0lh/index.m3u8
 #EXTINF:-1 tvg-id="GrandeTV.ve@SD" tvg-logo="https://i.imgur.com/jxCirrP.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Grande TV [HD]
 https://live20.bozztv.com/akamaissh101/ssh101/grandetv2240/playlist.m3u8
 #EXTINF:-1 tvg-id="GrandeTV.ve@SD" tvg-logo="https://i.imgur.com/jxCirrP.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Grande TV (fonte 2)
@@ -94,9 +100,11 @@ https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8
 #EXTINF:-1 tvg-id="OasisTelevision.ve@SD" tvg-logo="https://i.imgur.com/TEr1U90.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Oasis Televisión [HD]
 http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
-#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Onza TV [HD]
+#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Onza TV [FHD]
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Onza TV [HD] (fonte 2)
 https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8
-#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Onza TV (fonte 2)
+#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Onza TV (fonte 3)
 https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8
 #EXTINF:-1 tvg-id="PortuguesaTelevision.ve@SD" tvg-logo="https://i.imgur.com/jHUSfGz.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",PortuTV [SD]
 https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
@@ -120,6 +128,8 @@ https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 http://38.134.250.110:8000/play/a02i/index.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-logo="https://i.imgur.com/cxvkUvK.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Televen [SD] (fonte 2)
 http://181.78.8.199:8000/play/a09j/index.m3u8
+#EXTINF:-1 tvg-id="Televen.ve@SD" tvg-logo="https://i.imgur.com/cxvkUvK.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Televen [SD] (fonte 3)
+http://200.59.191.177:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-logo="https://i.imgur.com/wFC6Xxq.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Televisora de Oriente [SD]
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 #EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Torococo TV [HD]
@@ -153,13 +163,19 @@ https://vcp2.myplaytv.com/valetv/valetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-logo="https://i.imgur.com/gm1m8hW.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Venevision [SD]
 http://181.78.8.199:8000/play/a0if/index.m3u8
 #EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-logo="https://i.imgur.com/gm1m8hW.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Venevision [SD] (fonte 2)
+http://200.59.191.177:8000/play/a0li/index.m3u8
+#EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-logo="https://i.imgur.com/gm1m8hW.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Venevision [SD] (fonte 3)
 https://venevision-ioriver-cdn.encoders.immergo.tv/3/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-logo="https://i.imgur.com/vtGED07.jpg" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Venevisión Internacional [FHD]
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve@SD" tvg-logo="https://i.imgur.com/FeRTDqz.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Venezolana de Television [SD]
+http://200.59.191.177:8000/play/a0l5/index.m3u8
 #EXTINF:-1 tvg-id="VepacoTV.ve@SD" tvg-logo="https://i.imgur.com/0bqJksL.png" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Vepaco TV [SD]
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 #EXTINF:-1 tvg-id="WataVision.ve@SD" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Wata Vision
 https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8
+#EXTINF:-1 tvg-id="WataVision.ve@SD" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg" tvg-type="live" group-title="🇻🇪 Venezuela | Geral",Wata Vision [FHD] (fonte 2)
+https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 #EXTINF:-1 tvg-id="123TV.ve@SD" tvg-logo="https://i.imgur.com/xXGeZms.png" tvg-type="live" group-title="🇻🇪 Venezuela | Infantil",123TV [SD]
 http://200.59.191.177:8000/play/a0lb/index.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-type="live" group-title="🇻🇪 Venezuela | Legislativo",ANTV [HD]

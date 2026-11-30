@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/0uand/iptv-mundial/main/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-logo="https://i.imgur.com/D2qNVZ7.png" tvg-type="live" group-title="🇲🇾 Malásia | Filmes",CinemaWorld Vietnam [HD]
+http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="MaahTV.my@SD" tvg-logo="https://i.imgur.com/FkyueH6.png" tvg-type="live" group-title="🇲🇾 Malásia | Filmes",Maah TV [HD]
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Okey.my@SD" tvg-logo="https://i.imgur.com/V2jREQ5.png" tvg-type="live" group-title="🇲🇾 Malásia | Geral",Okey [FHD]

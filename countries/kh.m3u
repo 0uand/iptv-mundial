@@ -25,7 +25,9 @@ https://live.ams.com.kh/app/stream/playlist.m3u8
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Bayon TV (fonte 2)
 https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8
-#EXTINF:-1 tvg-id="CTN.kh@SD" tvg-logo="https://i.imgur.com/r523kOq.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",CTN
+#EXTINF:-1 tvg-id="CTN.kh@SD" tvg-logo="https://i.imgur.com/r523kOq.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",CTN [SD]
+https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
+#EXTINF:-1 tvg-id="CTN.kh@SD" tvg-logo="https://i.imgur.com/r523kOq.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",CTN (fonte 2)
 https://live.happywatch99.com/ctnhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-logo="https://i.imgur.com/jgVJt2G.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",CTV 9
 https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
@@ -38,9 +40,11 @@ https://server.dtvhd.com/memfs/92d5968d-1b58-486d-a1ba-7b5a3f21c16c.m3u8
 #EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-logo="https://i.imgur.com/TilslGU.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",MSJ TV [FHD]
 #EXTVLCOPT:http-referrer=https://www.iptvservice.site/
 https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-logo="https://i.imgur.com/TilslGU.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",MSJ TV [HD] (fonte 2)
+#EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-logo="https://i.imgur.com/TilslGU.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",MSJ TV [FHD] (fonte 2)
+https://live.msjtv.com/live/streams/playlist.m3u8
+#EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-logo="https://i.imgur.com/TilslGU.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",MSJ TV [HD] (fonte 3)
 http://124.248.165.18:1935/live/myStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-logo="https://i.imgur.com/TilslGU.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",MSJ TV (fonte 3)
+#EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-logo="https://i.imgur.com/TilslGU.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",MSJ TV (fonte 4)
 http://119.15.85.85:5080/LiveApp/streams/MSJTV_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Netlink TV [HD]
 https://netlink.netlinkbroadcaster.com/hls/test.m3u8

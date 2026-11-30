@@ -460,6 +460,8 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 #EXTINF:-1 tvg-id="GloboplayNovelas.br@SD" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",Globoplay Novelas [FHD]
 http://79.127.238.228:14455
 #EXTINF:-1 tvg-id="GloboplayNovelas.br@SD" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",Globoplay Novelas [FHD] (fonte 2)
+http://79.127.238.228:14455/VIVA.ts
+#EXTINF:-1 tvg-id="GloboplayNovelas.br@SD" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",Globoplay Novelas [FHD] (fonte 3)
 http://170.82.202.31/Viva/index.m3u8
 #EXTINF:-1 tvg-id="Homeful.ca@US" tvg-logo="https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",Homeful [HD]
 https://jmp2.uk/plu-67603668f433320008760af1.m3u8
@@ -661,10 +663,14 @@ http://170.83.49.66:8083/TVBRASILHD/index.m3u8
 http://170.84.165.204/TVBRASIL/index.m3u8
 #EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-logo="https://i.imgur.com/noqGfuy.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV Brasil Oeste [HD]
 https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCAJUIWEB.br@HD" tvg-logo="https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV CAJUI WEB [HD]
+https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV Cancao Nova [HD]
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV Cancao Nova [SD] (fonte 2)
 http://186.219.52.187/cancao_nova/index.m3u8
+#EXTINF:-1 tvg-id="TVCaravelas.br@SD" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV Caravelas [FHD]
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCarioca.br@SD" tvg-logo="https://i.imgur.com/mVWydMw.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV Carioca [HD]
 https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadedePetropolis.br@SD" tvg-logo="https://i.imgur.com/xUs8gHV.png" tvg-type="live" group-title="🇧🇷 Brasil | Geral",TV Cidade de Petrópolis [FHD]

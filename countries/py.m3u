@@ -44,7 +44,7 @@ https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 http://190.128.214.97:64333/play/a02w/index.m3u8
 #EXTINF:-1 tvg-id="OasisTV.py@SD" tvg-logo="https://i.imgur.com/u9umNKp.jpeg" tvg-type="live" group-title="🇵🇾 Paraguai | Entretenimento",Oasis TV [HD]
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
-#EXTINF:-1 tvg-id="PopuTV.py@SD" tvg-logo="https://i.imgur.com/UqCogyZ.png" tvg-type="live" group-title="🇵🇾 Paraguai | Entretenimento",Popu TV [FHD]
+#EXTINF:-1 tvg-id="PopuTV.py@SD" tvg-logo="https://i.imgur.com/UqCogyZ.png" tvg-type="live" group-title="🇵🇾 Paraguai | Entretenimento" catchup="flussonic" catchup-days="3",Popu TV [FHD]
 #EXTVLCOPT:http-referrer=https://www.popular.com.py/
 https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion
 #EXTINF:-1 tvg-id="PopuTV.py@SD" tvg-logo="https://i.imgur.com/UqCogyZ.png" tvg-type="live" group-title="🇵🇾 Paraguai | Entretenimento",Popu TV [FHD] (fonte 2)
@@ -90,7 +90,7 @@ https://tv-omega-nine.vercel.app/hls/live.m3u8
 https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="Latele.py@SD" tvg-logo="https://i.imgur.com/Qcf6Qev.png" tvg-type="live" group-title="🇵🇾 Paraguai | Geral",Latele [FHD] (fonte 2)
 http://190.128.214.97:64333/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="MonumentalTV.py@SD" tvg-logo="https://i.imgur.com/kEcOYML.png" tvg-type="live" group-title="🇵🇾 Paraguai | Geral",Monumental TV [FHD]
+#EXTINF:-1 tvg-id="MonumentalTV.py@SD" tvg-logo="https://i.imgur.com/kEcOYML.png" tvg-type="live" group-title="🇵🇾 Paraguai | Geral" catchup="flussonic" catchup-days="3",Monumental TV [FHD]
 #EXTVLCOPT:http-referrer=https://www.monumental.com.py/
 https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="MonumentalTV.py@SD" tvg-logo="https://i.imgur.com/kEcOYML.png" tvg-type="live" group-title="🇵🇾 Paraguai | Geral",Monumental TV [FHD] (fonte 2)

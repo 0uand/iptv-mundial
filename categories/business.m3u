@@ -56,8 +56,6 @@ https://yahoo-plex.amagi.tv/playlist.m3u8
 https://yahoo-roku-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YahooFinance.us@SD" tvg-logo="https://i.imgur.com/43oHsHL.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Negócios",Yahoo! Finance [FHD] (fonte 5)
 https://yahoo-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="YahooFinance.us@SD" tvg-logo="https://i.imgur.com/43oHsHL.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Negócios",Yahoo! Finance [FHD] (fonte 6)
-https://yahoo-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@EMEALiveEvent" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-type="live" group-title="🇬🇧 Reino Unido | Negócios",Bloomberg TV EMEA Live Event [HD]
 https://bloomberg.com/media-manifest/streams/eu-event.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@Europe" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-type="live" group-title="🇬🇧 Reino Unido | Negócios",Bloomberg TV Europe [HD]
@@ -81,6 +79,8 @@ https://www.desde-paraguay.com/pro.m3u8
 https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
 #EXTINF:-1 tvg-id="NegociosTV.es@SD" tvg-logo="https://i.imgur.com/yNRipxu.png" tvg-type="live" group-title="🇪🇸 Espanha | Negócios",Negocios TV [FHD]
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 tvg-id="NegociosTV.es@SD" tvg-logo="https://i.imgur.com/yNRipxu.png" tvg-type="live" group-title="🇪🇸 Espanha | Negócios",Negocios TV [FHD] (fonte 2)
+https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-type="live" group-title="🇨🇦 Canadá | Negócios",Bloomberg TV+ [HD]
 https://jmp2.uk/plu-62b976b93279cb000772c6f9.m3u8
 #EXTINF:-1 tvg-id="BNNBloomberg.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png" tvg-type="live" group-title="🇨🇦 Canadá | Negócios",BNN Bloomberg
@@ -130,8 +130,6 @@ https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
 #EXTINF:-1 tvg-id="NDTVProfit.in@SD" tvg-logo="https://i.imgur.com/WK4tZ6p.png" tvg-type="live" group-title="🇮🇳 Índia | Negócios",NDTV Profit [SD] (fonte 3)
 https://cdn.pishow.tv/ott/live/1287/master.m3u8
-#EXTINF:-1 tvg-id="NewsCapitalMarket.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png" tvg-type="live" group-title="🇮🇳 Índia | Negócios",News Capital Market [FHD]
-https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987
 #EXTINF:-1 tvg-id="TheBonus.in@SD" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg" tvg-type="live" group-title="🇮🇳 Índia | Negócios",The Bonus [FHD]
 https://stream.ottlive.co.in/thebonus/index.m3u8
 #EXTINF:-1 tvg-id="ZeeBusiness.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540" tvg-type="live" group-title="🇮🇳 Índia | Negócios",Zee Business [HD]
@@ -154,8 +152,6 @@ http://stream2.xiancity.cn/xatv3/playlist.m3u8
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-type="live" group-title="🇷🇺 Rússia | Negócios",RBK-TV [FHD]
 http://176.118.197.101/RBK/index.m3u8
-#EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-type="live" group-title="🇷🇺 Rússia | Negócios",RBK-TV [SD] (fonte 2)
-http://s7.merlive.am/RBK/index.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-type="live" group-title="🇷🇺 Rússia | Negócios",РБК [SD]
 https://uiptv.do.am/1ufc/701293058/playlist.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-type="live" group-title="🇷🇺 Rússia | Negócios",РБК [SD] (fonte 2)
@@ -167,10 +163,8 @@ https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-type="live" group-title="🇷🇺 Rússia | Negócios",РБК-ТВ [FHD]
 http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://i.imgur.com/bmkXfIE.png" tvg-type="live" group-title="🇹🇷 Turkiye | Negócios",Bloomberg HT [FHD]
-https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8
-#EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://i.imgur.com/bmkXfIE.png" tvg-type="live" group-title="🇹🇷 Turkiye | Negócios",Bloomberg HT [FHD] (fonte 2)
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
-#EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://i.imgur.com/bmkXfIE.png" tvg-type="live" group-title="🇹🇷 Turkiye | Negócios",Bloomberg HT (fonte 3)
+#EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://i.imgur.com/bmkXfIE.png" tvg-type="live" group-title="🇹🇷 Turkiye | Negócios",Bloomberg HT (fonte 2)
 http://193.123.61.120:3000/kanal/bloomberght
 #EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://i.imgur.com/bmkXfIE.png" tvg-type="live" group-title="🇹🇷 Turkiye | Negócios",BloombergHT [HD]
 https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8

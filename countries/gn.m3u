@@ -1,8 +1,18 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/0uand/iptv-mundial/main/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="GuineeTV1.gn@SD" tvg-logo="https://i.imgur.com/X1AUjHr.png" tvg-type="live" group-title="🇬🇳 Guinea | Entretenimento",Guinee TV1 [FHD]
+https://playtv4k.live/live/gtv1/index.m3u8
+#EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-logo="https://i.imgur.com/k8QBM5W.png" tvg-type="live" group-title="🇬🇳 Guinea | Filmes",IBM Soul TV [FHD]
+https://playtv4k.live/live/ibmsoultv/index.m3u8
 #EXTINF:-1 tvg-id="ATV.gn@SD" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" tvg-type="live" group-title="🇬🇳 Guinea | Geral",ATV [SD]
 https://guineetvdirect.online:3320/live/atvguineelive.m3u8
+#EXTINF:-1 tvg-id="CaviTV.gn@SD" tvg-logo="https://i.imgur.com/kwXzUwd.png" tvg-type="live" group-title="🇬🇳 Guinea | Geral",Cavi TV [FHD]
+https://broadlio.com/hls/tv/cavi-tv.m3u8
 #EXTINF:-1 tvg-id="EvasionTV.gn@SD" tvg-logo="https://i.imgur.com/TTWl2Iy.png" tvg-type="live" group-title="🇬🇳 Guinea | Geral",Evasion TV
 https://kali.vdopanel.com:3788/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="GMDTV.gn@SD" tvg-logo="https://i.imgur.com/RpBi6GM.png" tvg-type="live" group-title="🇬🇳 Guinea | Geral",GMD TV [FHD]
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-logo="https://i.imgur.com/oIe98p4.png" tvg-type="live" group-title="🇬🇳 Guinea | Geral",Kaback TV [FHD]
+https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-logo="https://i.imgur.com/FgKJiHZ.png" tvg-type="live" group-title="🇬🇳 Guinea | Geral",Kalac TV [FHD]
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 #EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" tvg-type="live" group-title="🇬🇳 Guinea | Notícias",Afrik Info TV

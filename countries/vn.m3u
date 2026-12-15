@@ -7,6 +7,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=185
 https://dethich.pw/htv2/index.m3u8
 #EXTINF:-1 tvg-id="HTV2.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png" tvg-type="live" group-title="🇻🇳 Vietnã | Entretenimento",HTV2 [FHD] (fonte 2)
 https://freem3u.xyz/api/live/play.m3u8?vid=191
+#EXTINF:-1 tvg-id="HTVCPlus.vn@SD" tvg-logo="https://i.ibb.co/BVckCtnc/IMG-2902.png" tvg-type="live" group-title="🇻🇳 Vietnã | Entretenimento",HTVC Plus [FHD]
+https://freem3u.xyz/api/live/play.m3u8?vid=132
 #EXTINF:-1 tvg-id="ONEChannel.vn@HD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab5%20-%20ON%20E%20Channel.png" tvg-type="live" group-title="🇻🇳 Vietnã | Entretenimento",ON E Channel [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=182
 #EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" tvg-type="live" group-title="🇻🇳 Vietnã | Entretenimento",ON Sports+ [HD]
@@ -23,8 +25,12 @@ https://freem3u.xyz/api/live/play.m3u8?vid=180
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 #EXTINF:-1 tvg-id="CanThoTV2.vn@SD" tvg-logo="https://i.ibb.co/JjVvkMsf/cantho2-2025.png" tvg-type="live" group-title="🇻🇳 Vietnã | Ciência",Can Tho TV 2 [FHD]
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="CanThoTV2.vn@SD" tvg-logo="https://i.ibb.co/JjVvkMsf/cantho2-2025.png" tvg-type="live" group-title="🇻🇳 Vietnã | Ciência",Can Tho TV 2 [FHD] (fonte 2)
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV5.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png" tvg-type="live" group-title="🇻🇳 Vietnã | Cultura",HTV5 [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=151
+#EXTINF:-1 tvg-id="HTVCPureVietnamese.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png" tvg-type="live" group-title="🇻🇳 Vietnã | Cultura",HTVC Pure Vietnamese [FHD]
+https://freem3u.xyz/api/live/play.m3u8?vid=13
 #EXTINF:-1 tvg-id="VinhLongTV2.vn@SD" tvg-logo="https://i.imgur.com/iluoazf.png" tvg-type="live" group-title="🇻🇳 Vietnã | Cultura",Vinh Long TV 2 [FHD]
 https://dethich.pw/thvl2/index.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV2.vn@SD" tvg-logo="https://i.imgur.com/iluoazf.png" tvg-type="live" group-title="🇻🇳 Vietnã | Cultura",Vinh Long TV 2 [FHD] (fonte 2)
@@ -63,16 +69,26 @@ https://freem3u.xyz/api/live/play.m3u8?vid=136
 https://freem3u.xyz/api/live/play.m3u8?vid=184
 #EXTINF:-1 tvg-id="HTVCFamily.vn@SD" tvg-logo="https://i.ibb.co/BVQtkHgF/IMG-2899.png" tvg-type="live" group-title="🇻🇳 Vietnã | Família",HTVC Family [HD]
 https://dethich.pw/htvcgiadinh/index.m3u8
+#EXTINF:-1 tvg-id="YouTV.vn@SD" tvg-logo="https://i.imgur.com/H8is0Qt.png" tvg-type="live" group-title="🇻🇳 Vietnã | Família",You TV
+https://freem3u.xyz/api/live/play.m3u8?vid=31
 #EXTINF:-1 tvg-id="BoxHits.vn@SD" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-type="live" group-title="🇻🇳 Vietnã | Filmes",Box Hits [HD]
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 tvg-id="ONMovies.vn@SD" tvg-logo="https://i.ibb.co/fdbgvtT8/IMG-2523.webp" tvg-type="live" group-title="🇻🇳 Vietnã | Filmes",ON Movies [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=181
 #EXTINF:-1 tvg-id="VinhLongTV3.vn@SD" tvg-logo="https://i.imgur.com/OQXEhqu.png" tvg-type="live" group-title="🇻🇳 Vietnã | Filmes",Vinh Long TV 3 [FHD]
 https://dethich.pw/thvl3/index.m3u8
+#EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-logo="https://i.imgur.com/mgp6RAU.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",An Giang TV 1 [SD]
+https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 #EXTINF:-1 tvg-id="AnNinhTV.vn@HD" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",An Ninh TV HD [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1 tvg-id="AnNinhTV.vn@HD" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",ANTV [FHD]
 https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8
+#EXTINF:-1 tvg-id="BinhThuanTV.vn@SD" tvg-logo="" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Binh Thuan TV [HD]
+https://dethich.pw/lamdong2/index.m3u8
+#EXTINF:-1 tvg-id="CanThoTV.vn@SD" tvg-logo="https://i.ibb.co/MDhNH26J/cantho1-2025.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Can Tho TV [FHD]
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8
+#EXTINF:-1 tvg-id="CanThoTV3.vn@SD" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Can Tho TV 3 [FHD]
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
 #EXTINF:-1 tvg-id="CaoBangTV.vn@SD" tvg-logo="https://i.imgur.com/dGonewm.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Cao Bằng TV [HD]
 https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="CanThoTV.vn@SD" tvg-logo="https://i.ibb.co/MDhNH26J/cantho1-2025.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Cần Thơ TV1 [FHD]
@@ -85,12 +101,18 @@ https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3
 https://dethich.pw/dongnai3/index.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV3.vn@SD" tvg-logo="https://i.imgur.com/6P39BiA.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Dong Nai TV 3 [HD] (fonte 2)
 https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
+#EXTINF:-1 tvg-id="DongThapTV.vn@SD" tvg-logo="https://i.ibb.co/XFX7yw0/logo2-1.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Dong Thap TV [HD]
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8
 #EXTINF:-1 tvg-id="GiaLaiTV.vn@SD" tvg-logo="https://i.imgur.com/oUSJX0X.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Gia Lai TV [HD]
 http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
+#EXTINF:-1 tvg-id="HaGiangTV.vn@SD" tvg-logo="https://i.imgur.com/zXqjjUf.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Ha Giang TV [HD]
+https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
 #EXTINF:-1 tvg-id="HaTinhTV.vn@SD" tvg-logo="https://i.imgur.com/4yIgKKx.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Ha Tinh TV [HD]
 https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
 #EXTINF:-1 tvg-id="HanoiTV1.vn@SD" tvg-logo="https://i.imgur.com/Je3K25E.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HanoiTV1 [HD]
 https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
+#EXTINF:-1 tvg-id="HiTV.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
 #EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HTV1 [FHD]
 https://dethich.pw/htv1/index.m3u8
 #EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HTV1 [FHD] (fonte 2)
@@ -203,6 +225,8 @@ https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
 #EXTINF:-1 tvg-id="ONBiBi.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" tvg-type="live" group-title="🇻🇳 Vietnã | Infantil",ON BiBi [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=178
+#EXTINF:-1 tvg-id="ONBiBi.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" tvg-type="live" group-title="🇻🇳 Vietnã | Infantil",ON BiBi [FHD] (fonte 2)
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
 #EXTINF:-1 tvg-id="ONKids.vn@SD" tvg-logo="https://i.ibb.co/RGsg8XfM/IMG-2512.webp" tvg-type="live" group-title="🇻🇳 Vietnã | Infantil",ON Kids [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=179
 #EXTINF:-1 tvg-id="ONInfoTV.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab9%20-%20ON%20Info%20TV.png" tvg-type="live" group-title="🇻🇳 Vietnã | Negócios",ON Info TV [FHD]
@@ -231,3 +255,5 @@ https://dethich.pw/htvcphim/index.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=176
 #EXTINF:-1 tvg-id="ONPhimViet.vn@SD" tvg-logo="https://i.ibb.co/Swvp1vwM/IMG-2525.jpg" tvg-type="live" group-title="🇻🇳 Vietnã | Séries",ON Phim Viet [FHD]
 https://vmttv.dpdns.org/tv360?id=175
+#EXTINF:-1 tvg-id="HTVCTravelandLife.vn@SD" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" tvg-type="live" group-title="🇻🇳 Vietnã | Viagem",HTVC Travel and Life [FHD]
+https://freem3u.xyz/api/live/play.m3u8?vid=133

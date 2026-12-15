@@ -21,9 +21,11 @@ https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
 http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
 #EXTINF:-1 tvg-id="ApsaraTV11.kh@SD" tvg-logo="https://i.imgur.com/9wJe71I.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Apsara TV11 [HD]
 https://live.ams.com.kh/app/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Bayon TV [HD]
+#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Bayon TV [FHD]
+https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Bayon TV [HD] (fonte 2)
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Bayon TV (fonte 2)
+#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" tvg-type="live" group-title="🇰🇭 Camboja | Geral",Bayon TV (fonte 3)
 https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-logo="https://i.imgur.com/r523kOq.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",CTN [SD]
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
@@ -60,9 +62,11 @@ https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 https://ip.pdtvhd.com/Khmer/streams/CTV5.m3u8
 #EXTINF:-1 tvg-id="TVK.kh@SD" tvg-logo="https://i.imgur.com/5hPxjcl.png" tvg-type="live" group-title="🇰🇭 Camboja | Geral",TVK [HD]
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-type="live" group-title="🇰🇭 Camboja | Notícias",BTV News [HD]
+#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-type="live" group-title="🇰🇭 Camboja | Notícias",BTV News [FHD]
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-type="live" group-title="🇰🇭 Camboja | Notícias",BTV News [HD] (fonte 2)
 https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-type="live" group-title="🇰🇭 Camboja | Notícias",BTV News (fonte 2)
+#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-type="live" group-title="🇰🇭 Camboja | Notícias",BTV News (fonte 3)
 https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8
 #EXTINF:-1 tvg-id="EACNewsTV.kh@SD" tvg-logo="https://i.imgur.com/EuYhS9Z.png" tvg-type="live" group-title="🇰🇭 Camboja | Notícias",EAC News TV
 https://live.eac-news.com/LiveApp/streams/eacnews.m3u8

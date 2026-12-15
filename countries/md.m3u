@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/0uand/iptv-mundial/main/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="BusuiocTV.md@SD" tvg-logo="https://i.imgur.com/CQtfBPu.png" tvg-type="live" group-title="🇲🇩 Moldávia | Música",Busuioc TV [FHD]
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 tvg-id="HitFM.md@SD" tvg-logo="https://i.imgur.com/QwqM5j6.png" tvg-type="live" group-title="🇲🇩 Moldávia | Música",Hit FM [FHD]
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="NorocTV.md@SD" tvg-logo="https://i.imgur.com/XvYqpqG.png" tvg-type="live" group-title="🇲🇩 Moldávia | Música",Noroc TV
@@ -16,6 +18,8 @@ https://radiolive.trm.md:8001/hls_rmm/muzical.m3u8
 https://tezaurtv.md/stream/index.m3u8
 #EXTINF:-1 tvg-id="RadioMoldovaTineret.md@SD" tvg-logo="https://i.imgur.com/h2oZuyc.png" tvg-type="live" group-title="🇲🇩 Moldávia | Entretenimento",Radio Moldova Tineret [FHD]
 https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
+#EXTINF:-1 tvg-id="DrochiaTV.md@SD" tvg-logo="https://i.imgur.com/O6YZ0D5.png" tvg-type="live" group-title="🇲🇩 Moldávia | Geral",Drochia TV [FHD]
+http://89.41.66.141:8000/tvdrochia
 #EXTINF:-1 tvg-id="Moldova1.md@SD" tvg-logo="https://i.imgur.com/ZbQY56v.png" tvg-type="live" group-title="🇲🇩 Moldávia | Geral",Moldova 1 [FHD]
 https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
 #EXTINF:-1 tvg-id="Moldova2.md@SD" tvg-logo="https://i.imgur.com/Hv6Nk8A.png" tvg-type="live" group-title="🇲🇩 Moldávia | Geral",Moldova 2 [FHD]
@@ -48,3 +52,5 @@ https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 https://realitatealive.md/tv/rlive.m3u8
 #EXTINF:-1 tvg-id="UNUTV.md@SD" tvg-logo="https://i.imgur.com/og3KpLe.png" tvg-type="live" group-title="🇲🇩 Moldávia | Notícias",UNU TV [FHD]
 https://live.unutv.md/hls/unutv/index.m3u8
+#EXTINF:-1 tvg-id="AgroTVMoldova.md@SD" tvg-logo="https://i.imgur.com/yY2RhEB.png" tvg-type="live" group-title="🇲🇩 Moldávia | Outdoor",Agro TV Moldova [FHD]
+https://live.agrotv.md/hls/agrotv/index.m3u8

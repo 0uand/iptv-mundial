@@ -3,6 +3,8 @@
 http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-logo="https://i.imgur.com/cDkIDIA.png" tvg-type="live" group-title="🇩🇿 Argélia | Esportes",El-Heddaf TV [FHD]
 https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-logo="https://i.imgur.com/cDkIDIA.png" tvg-type="live" group-title="🇩🇿 Argélia | Esportes",El-Heddaf TV [FHD] (fonte 2)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8
 #EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-type="live" group-title="🇩🇿 Argélia | Filmes",Nile Drama [SD]
 #EXTVLCOPT:http-referrer=https://entv.dz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -13,8 +15,12 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="ElBiladTV.dz@SD" tvg-logo="https://i.imgur.com/7c1JjCd.png" tvg-type="live" group-title="🇩🇿 Argélia | Geral",El Bilad TV [FHD]
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-id="ElHayatTV.dz@SD" tvg-logo="https://i.imgur.com/C0s1I8w.png" tvg-type="live" group-title="🇩🇿 Argélia | Geral",El Hayat TV [FHD]
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 #EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" tvg-logo="https://i.imgur.com/NKR8WFq.png" tvg-type="live" group-title="🇩🇿 Argélia | Geral",Elwatania TV (1080i)
 https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
+#EXTINF:-1 tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png" tvg-type="live" group-title="🇩🇿 Argélia | Geral",TV1 [FHD]
+http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-type="live" group-title="🇩🇿 Argélia | Geral",TV2 [FHD]
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-type="live" group-title="🇩🇿 Argélia | Geral",TV2 [FHD] (fonte 2)
@@ -31,3 +37,5 @@ https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" tvg-type="live" group-title="🇩🇿 Argélia | Notícias",Ennahar TV [FHD]
 http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" tvg-type="live" group-title="🇩🇿 Argélia | Notícias",TV3 [FHD]
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8

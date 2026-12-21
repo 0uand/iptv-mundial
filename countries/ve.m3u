@@ -49,8 +49,6 @@ https://cdnbarinas.tvzamora.com/veplus/index.m3u8
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" tvg-type="live" group-title="🇻🇪 Venezuela | Animação",MAX Anime [FHD]
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
-#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" tvg-type="live" group-title="🇻🇪 Venezuela | Animação",MAX Anime [HD] (fonte 2)
-http://45.228.234.9:8000/play/a06u/index.m3u8
 #EXTINF:-1 tvg-id="EXCTV.ve@SD" tvg-logo="https://i.imgur.com/Znd1Ml9.png" tvg-type="live" group-title="🇻🇪 Venezuela | Ciência",Explosión Creativa [HD]
 https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalDiplomatico.ve@SD" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" tvg-type="live" group-title="🇻🇪 Venezuela | Cultura",Canal Diplomatico
@@ -203,6 +201,8 @@ https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 http://200.59.191.177:8000/play/a0lb/index.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-type="live" group-title="🇻🇪 Venezuela | Legislativo",ANTV [HD]
 http://181.78.8.199:8000/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-type="live" group-title="🇻🇪 Venezuela | Legislativo",ANTV [SD] (fonte 2)
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-logo="https://i.imgur.com/vKfOavW.png" tvg-type="live" group-title="🇻🇪 Venezuela | Notícias",Canal I [FHD]
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@SD" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-type="live" group-title="🇻🇪 Venezuela | Notícias",Telesur [SD]
@@ -217,7 +217,7 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@HD" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-type="live" group-title="🇻🇪 Venezuela | Notícias",Telesur HD [FHD]
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
-#EXTINF:-1 tvg-id="UN24.ve@untv720" tvg-logo="https://i.imgur.com/nGJlulj.png" tvg-type="live" group-title="🇻🇪 Venezuela | Notícias",UN24 [HD]
+#EXTINF:-1 tvg-id="UN24.ve@SD" tvg-logo="https://i.imgur.com/nGJlulj.png" tvg-type="live" group-title="🇻🇪 Venezuela | Notícias",UN24 [HD]
 #EXTVLCOPT:http-referrer=https://un24.tv/
 https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
 #EXTINF:-1 tvg-id="SunChannel.ve@SD" tvg-logo="https://i.imgur.com/B26qL3e.png" tvg-type="live" group-title="🇻🇪 Venezuela | Viagem",Sun Channel [HD]

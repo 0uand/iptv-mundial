@@ -9,8 +9,6 @@ https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" group-title="🇧🇷 Brasil | Legislativo",TV Camara [SD]
 http://186.219.52.187/tv_camara/index.m3u8
-#EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" group-title="🇧🇷 Brasil | Legislativo",TV Camara [HD] (fonte 2)
-http://170.83.49.66:8083/TVCAMARAHD/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" group-title="🇧🇷 Brasil | Legislativo",TV Câmara [FHD]
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVCamara2.br@SD" tvg-logo="https://i.imgur.com/dHrUG1R.png" tvg-type="live" group-title="🇧🇷 Brasil | Legislativo",TV Câmara 2 [FHD]
@@ -224,6 +222,8 @@ http://190.93.224.42/JUSTICIA-TV/index.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/justicia.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-type="live" group-title="🇻🇪 Venezuela | Legislativo",ANTV [HD]
 http://181.78.8.199:8000/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" tvg-type="live" group-title="🇻🇪 Venezuela | Legislativo",ANTV [SD] (fonte 2)
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
 #EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-type="live" group-title="🇪🇨 Equador | Legislativo",TV Legislativa [FHD]
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SenadoTV.py@SD" tvg-logo="https://i.imgur.com/LzgODUS.png" tvg-type="live" group-title="🇵🇾 Paraguai | Legislativo",Senado TV [SD]
@@ -234,6 +234,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 #EXTINF:-1 tvg-id="TVCamara.py@SD" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" tvg-type="live" group-title="🇵🇾 Paraguai | Legislativo",TV Camara [FHD] (fonte 3)
 http://158.172.217.18:8000/play/a00m/index.m3u8
+#EXTINF:-1 tvg-id="Canal9CongresodelaRepublica.gt@SD" tvg-logo="https://i.imgur.com/gvS8mNy.png" tvg-type="live" group-title="🇬🇹 Guatemala | Legislativo",Canal 9 Congreso de la Republica (576i)
+http://200.115.96.61:9090/play/a0l2/index.m3u8
 #EXTINF:-1 tvg-id="LegislativeAssemblyofElSalvador.sv@SD" tvg-logo="https://i.imgur.com/OBuiCyb.png" tvg-type="live" group-title="🇸🇻 El Salvador | Legislativo",Legislative Assembly of El Salvador [FHD]
 https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-type="live" group-title="🇵🇹 Portugal | Legislativo",ARTV Canal Parlamento [HD]

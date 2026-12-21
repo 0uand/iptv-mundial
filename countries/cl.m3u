@@ -99,8 +99,6 @@ https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/p
 http://186.148.196.100:8000/play/a02z
 #EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" tvg-type="live" group-title="🇨🇱 Chile | Música",V Classic TV [HD] (fonte 2)
 https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
-#EXTINF:-1 tvg-id="13E.cl@SD" tvg-logo="https://i.imgur.com/utI1tJV.png" tvg-type="live" group-title="🇨🇱 Chile | Entretenimento",13 Entretención [FHD]
-https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
 #EXTINF:-1 tvg-id="13Realities.cl@SD" tvg-logo="https://i.imgur.com/m0SuwMU.png" tvg-type="live" group-title="🇨🇱 Chile | Entretenimento",13 Realities [FHD]
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-id="CanalChilote.cl@SD" tvg-logo="https://i.imgur.com/mdYIKyt.png" tvg-type="live" group-title="🇨🇱 Chile | Entretenimento",Canal Chilote [HD]
@@ -125,8 +123,6 @@ https://vdochile.com:3194/live/mvqutymylive.m3u8
 https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8
 #EXTINF:-1 tvg-id="EnerGeek.cl@SD" tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" tvg-type="live" group-title="🇨🇱 Chile | Animação",EnerGeek [HD]
 https://backend.energeek.cl/webtv/egretroweb/index.m3u8?token=ZZDemoIPTVGH
-#EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-type="live" group-title="🇨🇱 Chile | Animação",Plim Plim [SD]
-http://186.148.196.100:8000/play/a00d
 #EXTINF:-1 tvg-id="13Humor.cl@SD" tvg-logo="https://i.imgur.com/56uwseX.png" tvg-type="live" group-title="🇨🇱 Chile | Comédia",13 Humor [FHD]
 https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
 #EXTINF:-1 tvg-id="13C.cl@SD" tvg-logo="https://i.imgur.com/Zfe2f5j.png" tvg-type="live" group-title="🇨🇱 Chile | Cultura",13C [FHD]
@@ -171,8 +167,6 @@ http://181.78.79.131:8000/play/a0q9
 https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
 #EXTINF:-1 tvg-id="TurfMovil.cl@SD" tvg-logo="https://i.imgur.com/TwIe4lK.png" tvg-type="live" group-title="🇨🇱 Chile | Esportes",Turf Movil [HD]
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
-#EXTINF:-1 tvg-id="13P.cl@SD" tvg-logo="https://i.imgur.com/R6D228s.png" tvg-type="live" group-title="🇨🇱 Chile | Estilo de vida",13 Prime [FHD]
-https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8
 #EXTINF:-1 tvg-id="Wapp.cl@SD" tvg-logo="https://i.imgur.com/Bv1yJ1d.png" tvg-type="live" group-title="🇨🇱 Chile | Estilo de vida",Wapp [FHD]
 https://stream.wapptv.cl/video/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-type="live" group-title="🇨🇱 Chile | Filmes",Star Channel [HD]
@@ -412,6 +406,8 @@ https://unlimited6-cl.dps.live/vtv/vtv.smil/playlist.m3u8
 http://45.170.130.224:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="13Kids.cl@SD" tvg-logo="https://i.imgur.com/8WJUbSD.png" tvg-type="live" group-title="🇨🇱 Chile | Infantil",13 Kids [FHD]
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
+#EXTINF:-1 tvg-id="FunBox.cl@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10" tvg-type="live" group-title="🇨🇱 Chile | Infantil",FunBox [FHD]
+http://186.148.196.100:8000/play/a00d
 #EXTINF:-1 tvg-id="Tevex.cl@SD" tvg-logo="https://i.imgur.com/FnInQRd.png" tvg-type="live" group-title="🇨🇱 Chile | Negócios",Tevex [HD]
 https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:-1 tvg-id="Tevex.cl@SD" tvg-logo="https://i.imgur.com/FnInQRd.png" tvg-type="live" group-title="🇨🇱 Chile | Negócios",Tevex [HD] (fonte 2)

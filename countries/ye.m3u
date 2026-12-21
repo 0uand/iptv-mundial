@@ -1,4 +1,12 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/0uand/iptv-mundial/main/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-logo="https://i.imgur.com/H5Oi2NS.png" tvg-type="live" group-title="🇾🇪 Iêmen | Cultura",Yemen Shabab Channel [SD]
+http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
+#EXTINF:-1 tvg-id="AdenTV.ye@SD" tvg-logo="https://i.imgur.com/ut3fI8D.png" tvg-type="live" group-title="🇾🇪 Iêmen | Geral",Aden TV [FHD]
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+#EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-logo="https://i.imgur.com/klCgyAL.png" tvg-type="live" group-title="🇾🇪 Iêmen | Geral",AIC TV [SD]
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+#EXTINF:-1 tvg-id="AlHawyah.ye@SD" tvg-logo="https://i.imgur.com/PbzccXt.png" tvg-type="live" group-title="🇾🇪 Iêmen | Geral",Al-Hawyah [SD]
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye@SD" tvg-logo="https://i.imgur.com/8TzcJu5.png" tvg-type="live" group-title="🇾🇪 Iêmen | Geral",Yemen Today TV [SD]
 https://video.yementdy.tv/hls/yementoday.m3u8
 #EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-logo="https://i.imgur.com/V055t5e.png" tvg-type="live" group-title="🇾🇪 Iêmen | Notícias",Al Masirah [FHD]

@@ -45,6 +45,8 @@ https://tv.webmedialive.com/azatvhn/live/playlist.m3u8
 https://novacasthd.com/hls/azatvhn/index.m3u8
 #EXTINF:-1 tvg-id="AztecaHonduras.hn@SD" tvg-logo="https://i.imgur.com/sxFh1dw.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",Azteca Honduras [HD]
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
+#EXTINF:-1 tvg-id="AztecaHonduras.hn@SD" tvg-logo="https://i.imgur.com/sxFh1dw.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",Azteca Honduras [HD] (fonte 2)
+https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal11.hn@SD" tvg-logo="https://i.imgur.com/Sht2Rd4.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",Canal 11 [FHD]
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal32STO.hn@SD" tvg-logo="https://i.imgur.com/dS4Gb0Q.jpg" tvg-type="live" group-title="🇭🇳 Honduras | Geral",Canal 32 STO [HD]
@@ -126,7 +128,9 @@ https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
 https://s.emisoras.tv:8081/tvcopan/index.m3u8
 #EXTINF:-1 tvg-id="UNAHUTV.hn@SD" tvg-logo="https://i.imgur.com/GhzaYbK.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",UNAH UTV [SD]
 https://live-utv.unah.edu.hn/web/salida.m3u8
-#EXTINF:-1 tvg-id="VTV.hn@SD" tvg-logo="https://i.imgur.com/CsPkwD5.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",VTV [SD]
+#EXTINF:-1 tvg-id="VTV.hn@SD" tvg-logo="https://i.imgur.com/CsPkwD5.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",VTV [HD]
+https://streaming.onnethn.com/VTV/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV.hn@SD" tvg-logo="https://i.imgur.com/CsPkwD5.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",VTV [SD] (fonte 2)
 https://d3q93l5bumjyoq.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="WaldivisionInternacional.hn@SD" tvg-logo="https://i.imgur.com/NB8pfpb.png" tvg-type="live" group-title="🇭🇳 Honduras | Geral",Waldivision Internacional
 https://media.streambrothers.com:19360/8308/8308.m3u8
@@ -136,6 +140,10 @@ https://novacasthd.com/hls/buendiamundo/index.m3u8
 https://servilive.com:3508/stream/play.m3u8
 #EXTINF:-1 tvg-id="CholusatSur36.hn@SD" tvg-logo="https://i.imgur.com/6qL2hE5.png" tvg-type="live" group-title="🇭🇳 Honduras | Notícias",Cholusat Sur 36 [SD]
 http://audiotvserver.net:1935/livemedia/cholusat/playlist.m3u8
+#EXTINF:-1 tvg-id="HCH.hn@SD" tvg-logo="https://i.imgur.com/2CB5ezq.png" tvg-type="live" group-title="🇭🇳 Honduras | Notícias",HCH [FHD]
+http://190.124.20.69/HCH/index.m3u8
+#EXTINF:-1 tvg-id="HCH.hn@SD" tvg-logo="https://i.imgur.com/2CB5ezq.png" tvg-type="live" group-title="🇭🇳 Honduras | Notícias",HCH [HD] (fonte 2)
+https://streaming.onnethn.com/HCH/playlist.m3u8
 #EXTINF:-1 tvg-id="ICNDigital.hn@SD" tvg-logo="https://i.imgur.com/UCZVQgj.png" tvg-type="live" group-title="🇭🇳 Honduras | Notícias",ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 #EXTINF:-1 tvg-id="LencaTV.hn@SD" tvg-logo="https://i.imgur.com/fc5IHSy.png" tvg-type="live" group-title="🇭🇳 Honduras | Notícias",Lenca Television Canal 40 [HD]

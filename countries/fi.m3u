@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/0uand/iptv-mundial/main/epg/guide.xml.gz"
 #EXTINF:-1 tvg-id="JRTVJarviradio.fi@SD" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" tvg-type="live" group-title="🇫🇮 Finlândia | Música",JRTV Järviradio [FHD]
 https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
-#EXTINF:-1 tvg-id="MTVSub.fi@SD" tvg-logo="https://i.imgur.com/rmV8LO1.png" tvg-type="live" group-title="🇫🇮 Finlândia | Música",MTV Sub [HD]
+#EXTINF:-1 tvg-id="MTVSub.fi@HD" tvg-logo="https://i.imgur.com/rmV8LO1.png" tvg-type="live" group-title="🇫🇮 Finlândia | Música",MTV Sub [HD]
 https://live-fi.tvkaista.net/sub/live.m3u8
 #EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-logo="https://i.imgur.com/YteKXJy.png" tvg-type="live" group-title="🇫🇮 Finlândia | Música",Navahang TV [HD]
 https://hls.navahang.live/hls/stream.m3u8
@@ -13,7 +13,7 @@ https://d3453fcf.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="Liv.fi@SD" tvg-logo="https://i.imgur.com/k6NsXBj.png" tvg-type="live" group-title="🇫🇮 Finlândia | Entretenimento",Liv [HD]
 https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="MTVAva.fi@SD" tvg-logo="https://i.imgur.com/WxNCiAk.png" tvg-type="live" group-title="🇫🇮 Finlândia | Entretenimento",MTV Ava [HD]
+#EXTINF:-1 tvg-id="MTVAva.fi@HD" tvg-logo="https://i.imgur.com/WxNCiAk.png" tvg-type="live" group-title="🇫🇮 Finlândia | Entretenimento",MTV Ava [HD]
 https://live-fi.tvkaista.net/ava/live.m3u8
 #EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" tvg-logo="https://i.imgur.com/MsIx7Ax.png" tvg-type="live" group-title="🇫🇮 Finlândia | Entretenimento",People are Awesome [HD]
 https://jukin-peopleareawesome-2-fi.samsung.wurl.tv/playlist.m3u8
@@ -43,9 +43,9 @@ https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
 https://9485e5d3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dob3N0SU5UTF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",Mechplus [HD]
 https://mechtvltd-mechplus-1-fi.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV3.fi@SD" tvg-logo="https://i.imgur.com/C5rQbBM.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",MTV3 [HD]
+#EXTINF:-1 tvg-id="MTV3.fi@HD" tvg-logo="https://i.imgur.com/C5rQbBM.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",MTV3 [HD]
 https://live-fi.tvkaista.net/mtv3/live.m3u8
-#EXTINF:-1 tvg-id="MTV3.fi@SD" tvg-logo="https://i.imgur.com/C5rQbBM.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",MTV3 [SD] (fonte 2)
+#EXTINF:-1 tvg-id="MTV3.fi@HD" tvg-logo="https://i.imgur.com/C5rQbBM.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",MTV3 [SD] (fonte 2)
 #EXTVLCOPT:http-referrer=http://195.222.7.17:8002/
 http://195.222.7.17:8002/ch352
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",NatureTime Finland [FHD]
@@ -65,6 +65,8 @@ https://live-fi.tvkaista.net/star-channel/live.m3u8
 https://amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowww-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",World of Love Island [FHD]
 https://worldofloveisland-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="YleTeemaFem.fi@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",Yle Teema & Fem [FHD]
+http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
 #EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-logo="https://i.imgur.com/6yXZwUL.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",YLE TV 1 [FHD]
 https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
 #EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-logo="https://i.imgur.com/6yXZwUL.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",YLE TV 1 [HD] (fonte 2)
@@ -77,6 +79,10 @@ https://live-fi.tvkaista.net/yle-tv2/live.m3u8
 https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
 #EXTINF:-1 tvg-id="YleTeemaFem.fi@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",YLE TV Teema & Fem [HD] (fonte 2)
 https://live-fi.tvkaista.net/yle-teema-fem/live.m3u8
+#EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-logo="https://i.imgur.com/6yXZwUL.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",Yle TV1 [HD]
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
+#EXTINF:-1 tvg-id="YleTV2.fi@SD" tvg-logo="https://i.imgur.com/4xkc6PL.png" tvg-type="live" group-title="🇫🇮 Finlândia | Geral",Yle TV2 [HD]
+http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
 #EXTINF:-1 tvg-id="MTVUutiset.fi@SD" tvg-logo="https://i.imgur.com/ZO8ShOK.png" tvg-type="live" group-title="🇫🇮 Finlândia | Notícias",MTV Uutiset [HD]
 https://live.streaming.a2d.tv/asset/20025962.isml/.m3u8
 #EXTINF:-1 tvg-id="NopolaNews.fi@SD" tvg-logo="https://i.imgur.com/vDoQaGl.png" tvg-type="live" group-title="🇫🇮 Finlândia | Notícias",Nopola News [FHD]

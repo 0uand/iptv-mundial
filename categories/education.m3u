@@ -39,8 +39,6 @@ https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
 http://flash1.crossdigital.com.br/2063/2063/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMackenzie.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png" tvg-type="live" group-title="🇧🇷 Brasil | Educação",TV Mackenzie [SD]
 https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
-#EXTINF:-1 tvg-id="TVUFG.br@SD" tvg-logo="https://i.imgur.com/Yp3dbJo.png" tvg-type="live" group-title="🇧🇷 Brasil | Educação",TV UFG [HD]
-http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 #EXTINF:-1 tvg-id="UnisulTV.br@SD" tvg-logo="https://i.imgur.com/N0TvAFz.png" tvg-type="live" group-title="🇧🇷 Brasil | Educação",UNISUL TV [HD]
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 #EXTINF:-1 tvg-id="UniTVPortoAlegre.br@SD" tvg-logo="https://i.imgur.com/GmA5uuk.png" tvg-type="live" group-title="🇧🇷 Brasil | Educação",UniTV Porto Alegre [SD]
@@ -56,7 +54,7 @@ https://cloudflare.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="Create.us@SD" tvg-logo="https://i.imgur.com/gJX2K4F.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",Create [FHD]
 https://create.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="CreaTVChannel28.us@SD" tvg-logo="https://i.imgur.com/rvQdzL1.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",CreaTV Classrooms Channel 28 (San Jose CA) [HD]
-https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="DKN.us@SD" tvg-logo="https://i.imgur.com/DIau0GB.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",DC.gov DKN (Washington DC) [FHD]
 https://video.oct.dc.gov/out/u/DKN.m3u8
 #EXTINF:-1 tvg-id="DetroitChannel22.us@SD" tvg-logo="https://i.imgur.com/zAdcg9m.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",Detroit Channel 22 [HD]
@@ -86,7 +84,7 @@ https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MCPSSTV.us@SD" tvg-logo="https://i.imgur.com/qo5sk1g.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",Mobile County Public Schools TV Network (MCPSS) [HD]
 https://5b200f5268ceb.streamlock.net/MCPSS/MCPSS247.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us@SD" tvg-logo="https://i.imgur.com/gS4x0uX.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",Monroe Community Media Education Channel [FHD]
-https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="NashuaETV.us@SD" tvg-logo="https://i.imgur.com/iv9Vfcb.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",Nashua ETV Channel 22 Nashua NH [HD]
 https://livestream.telvue.com/nashuanh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NatickEducationChannel.us@SD" tvg-logo="https://i.imgur.com/VKU9qwy.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",Natick Education Channel [HD]
@@ -137,7 +135,7 @@ https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
 https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us@SD" tvg-logo="https://i.imgur.com/65dP4BE.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",World Channel [FHD]
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-id="WorldChannel.us@KOCETV" tvg-logo="https://i.imgur.com/65dP4BE.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",World Channel KOCE-TV
+#EXTINF:-1 tvg-id="WorldChannel.us@KOCETV" tvg-logo="https://i.imgur.com/65dP4BE.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",World Channel KOCE-TV [HD]
 https://world.lls.pbs.org/index_720p.m3u8
 #EXTINF:-1 tvg-id="WPSTV.us@SD" tvg-logo="https://i.imgur.com/zwzmwse.jpg" tvg-type="live" group-title="🇺🇸 Estados Unidos | Educação",WPS TV [SD]
 https://2-fss-2.streamhoster.com/pl_120/amlst:203530-1426406/playlist.m3u8
@@ -302,8 +300,6 @@ http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8
 #EXTINF:-1 tvg-id="JiangsuEducationalChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsjy.jpg" tvg-type="live" group-title="🇨🇳 China | Educação",江苏教育 [SD] (fonte 2)
 http://183.207.248.71/gitv/live1/G_JSJY/G_JSJY
-#EXTINF:-1 tvg-id="DaVinci.ru@SD" tvg-logo="https://i.imgur.com/iBx7K1M.png" tvg-type="live" group-title="🇷🇺 Rússia | Educação",Da Vinci [SD]
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Doctor.ru@SD" tvg-logo="https://i.imgur.com/VNirxxn.png" tvg-type="live" group-title="🇷🇺 Rússia | Educação",Doctor [SD]
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="EnglishClass.ru@SD" tvg-logo="https://i.imgur.com/gst7wW7.png" tvg-type="live" group-title="🇷🇺 Rússia | Educação",English Class HD [FHD]
@@ -372,8 +368,6 @@ https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
 #EXTINF:-1 tvg-id="EdutainmentTV.mn@SD" tvg-logo="https://i.imgur.com/0m8t3vh.png" tvg-type="live" group-title="🇲🇳 Mongólia | Educação",Education [FHD] (fonte 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd
-#EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" tvg-type="live" group-title="🇰🇿 Cazaquistão | Educação",Manas TV [FHD]
-http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-id="EBCGeneralEducation.kh@SD" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" tvg-type="live" group-title="🇰🇭 Camboja | Educação",EBC General Education [HD]
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" tvg-type="live" group-title="🇰🇭 Camboja | Educação",EBC Lifelong Learning [HD]
@@ -384,18 +378,18 @@ http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WikiTV.kh@SD" tvg-logo="https://i.imgur.com/rnV0Ui1.png" tvg-type="live" group-title="🇰🇭 Camboja | Educação",WIKI TV [HD]
 https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" tvg-type="live" group-title="🇰🇿 Cazaquistão | Educação",Manas TV [FHD]
+http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-id="PalestineEdu.ps@SD" tvg-logo="https://i.imgur.com/AwVHXyC.png" tvg-type="live" group-title="🇵🇸 Palestine | Educação",Palestine Edu [FHD]
 https://pbc.furrera.ps/PalestineEDU/index.m3u8
-#EXTINF:-1 tvg-id="CharanaTV.lk@SD" tvg-logo="" tvg-type="live" group-title="🇱🇰 Sri Lanka | Educação",Charana TV [SD]
-https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 #EXTINF:-1 tvg-id="Yaslyk.tm@SD" tvg-logo="https://i.imgur.com/QVWBNGM.png" tvg-type="live" group-title="🇹🇲 Turcomenistão | Educação",Ýaşlyk [SD]
 https://alpha.tv.online.tm/hls/ch002.m3u8
 #EXTINF:-1 tvg-id="Yaslyk.tm@SD" tvg-logo="https://i.imgur.com/QVWBNGM.png" tvg-type="live" group-title="🇹🇲 Turcomenistão | Educação",Ýaşlyk [SD] (fonte 2)
 https://alpha.tv.online.tm/legacyhls/ch002.m3u8
-#EXTINF:-1 tvg-id="ShamsTV.af@SD" tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-type="live" group-title="🇦🇫 Afeganistão | Educação",Shams TV [FHD]
-https://fflive-darya-educationtv.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" tvg-type="live" group-title="🇰🇬 Quirguistão | Educação",Manas TV
 http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0
+#EXTINF:-1 tvg-id="ShamsTV.af@SD" tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-type="live" group-title="🇦🇫 Afeganistão | Educação",Shams TV [FHD]
+https://fflive-darya-educationtv.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="A2iNaija.sn@SD" tvg-logo="https://i.imgur.com/yq7ghPE.jpg" tvg-type="live" group-title="🇸🇳 Senegal | Educação",A2i Naija [HD]
 https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz@SD" tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-type="live" group-title="🇲🇿 Moçambique | Educação",Televisao Academica (576i)

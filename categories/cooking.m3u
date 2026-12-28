@@ -19,12 +19,6 @@ http://23.237.104.106:8080/USA_COOKING/index.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=46
 #EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Culinária",Food Network [HD]
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Culinária",Food Network EMEA [HD]
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Culinária",Food Network Latin America [FHD]
-http://168.196.127.137:6001/play/a09v/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Culinária",Food Network Latin America [FHD] (fonte 2)
-https://cdnbarinas.tvzamora.com/food_network/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Culinária",Food Network Latin America Brazil [HD]
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="GordonRamsaysHellsKitchen.us@SD" tvg-logo="https://i.imgur.com/WgN4T18.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Culinária",Gordon Ramsay's Hell's Kitchen
@@ -62,13 +56,13 @@ https://jmp2.uk/plu-5f998c1fc54853000797bacd.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD]
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD] (fonte 2)
-http://138.121.15.230:9002/EL-GOURMET/index.m3u8
-#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD] (fonte 3)
-http://190.61.101.11:7050/play/a09s/index.m3u8?hls
-#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD] (fonte 4)
-https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
-#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD] (fonte 5)
 http://38.250.174.39:8199/play/a01e/index.m3u8
+#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD] (fonte 3)
+http://138.121.15.230:9002/EL-GOURMET/index.m3u8
+#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [FHD] (fonte 4)
+http://190.61.101.11:7050/play/a09s/index.m3u8?hls
+#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet [SD] (fonte 5)
+https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-type="live" group-title="🇦🇷 Argentina | Culinária",El Gourmet South [FHD]
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCocina.de@ES" tvg-logo="https://i.imgur.com/LRtfQla.png" tvg-type="live" group-title="🇪🇸 Espanha | Culinária",Pluto TV Cocina
@@ -119,8 +113,6 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇷🇴 Romênia | Culinária",Food Network (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-type="live" group-title="🇷🇴 Romênia | Culinária",Food Network HD (1080i)
-http://92.83.151.161:8808/play/a050/index.m3u8
 #EXTINF:-1 tvg-id="FoodFood.in@SD" tvg-logo="https://i.imgur.com/J930pA1.png" tvg-type="live" group-title="🇮🇳 Índia | Culinária",Food Food [SD]
 https://cdn.pishow.tv/ott/live/267/master.m3u8
 #EXTINF:-1 tvg-id="FoodFood.in@SD" tvg-logo="https://i.imgur.com/J930pA1.png" tvg-type="live" group-title="🇮🇳 Índia | Culinária",Food Food [SD] (fonte 2)
@@ -140,16 +132,10 @@ http://31.148.48.15/Eda_Premium_HD/index.m3u8
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" tvg-type="live" group-title="🇷🇺 Rússia | Culinária",Telecafe [SD]
 http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" tvg-type="live" group-title="🇷🇺 Rússia | Culinária",Telecafe [SD] (fonte 2)
-https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="CityEdenReceptyGurmana.ru@HD" tvg-logo="https://i.imgur.com/wR0pvRc.png" tvg-type="live" group-title="🇷🇺 Rússia | Culinária",Сити Эдем Рецепты Гурмана
 https://cityeden.catcast.tv/content/47516/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" tvg-type="live" group-title="🇷🇺 Rússia | Culinária",Телекафе [SD]
 http://31.148.48.15/Telekafe/index.m3u8
-#EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png" tvg-type="live" group-title="🇦🇪 Emirados Árabes | Culinária",Fatafeat [HD]
-http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
-#EXTINF:-1 tvg-id="beINGourmet.qa@SD" tvg-logo="https://i.imgur.com/Iqvl7GS.png" tvg-type="live" group-title="🇶🇦 Catar | Culinária",beIN Gourmet [HD]
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 #EXTINF:-1 tvg-id="Foody.il@SD" tvg-logo="https://images.open-epg.com/18748363.png" tvg-type="live" group-title="🇮🇱 Israel | Culinária",Foody [FHD]
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg" tvg-type="live" group-title="🇮🇩 Indonésia | Culinária",Dens Food Channel
@@ -158,13 +144,11 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="GustoTV.ca@SD" tvg-logo="https://i.imgur.com/swUX3hQ.png" tvg-type="live" group-title="🇳🇿 Nova Zelândia | Culinária",Gusto TV [FHD]
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" tvg-type="live" group-title="🇵🇰 Paquistão | Culinária",Masala TV [SD]
-http://103.250.28.74:8000/play/a02x/index.m3u8
-#EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" tvg-type="live" group-title="🇵🇰 Paquistão | Culinária",Masala TV (fonte 2)
-https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" tvg-type="live" group-title="🇲🇳 Mongólia | Culinária",Телекафе [HD]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+#EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" tvg-type="live" group-title="🇵🇰 Paquistão | Culinária",Masala TV
+https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 #EXTINF:-1 tvg-id="KitchenTV.rs@SD" tvg-logo="https://i.imgur.com/WcGKc4C.png" tvg-type="live" group-title="🇷🇸 Sérvia | Culinária",Kitchen TV [SD]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a03n

@@ -54,7 +54,7 @@ https://dethich.pw/htvthethao/index.m3u8
 #EXTINF:-1 tvg-id="HTVSports.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png" tvg-type="live" group-title="🇻🇳 Vietnã | Esportes",HTV Sports (1080i)
 https://vmttv.dpdns.org/tv360?id=htv-the-thao
 #EXTINF:-1 tvg-id="ONGolf.vn@SD" tvg-logo="https://i.ibb.co/NbTq5Z6/IMG-2511.webp" tvg-type="live" group-title="🇻🇳 Vietnã | Esportes",ON Golf [FHD]
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
+https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel
 #EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports%20HD.png" tvg-type="live" group-title="🇻🇳 Vietnã | Esportes",ON Sports HD [HD]
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="VTV6.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp" tvg-type="live" group-title="🇻🇳 Vietnã | Esportes",VTV6 [FHD]
@@ -115,7 +115,7 @@ https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=32
 #EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HTV1 [FHD]
 https://dethich.pw/htv1/index.m3u8
-#EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral" catchup="default" catchup-source="https://freem3u.xyz/api/live/play.m3u8?vid=190&utc={utc}&lutc={lutc}" catchup-days="1",HTV1 [FHD] (fonte 2)
+#EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HTV1 [FHD] (fonte 2)
 https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1 tvg-id="HTV7.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",HTV7 [FHD]
 https://dethich.pw/htv7/index.m3u8
@@ -135,7 +135,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=186
 https://qpvn.vn/live/qpvn/master.m3u8
 #EXTINF:-1 tvg-id="QPVN.vn@HD" tvg-logo="https://i.imgur.com/GQO7UNu.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",QPVN HD [FHD] (fonte 2)
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
-#EXTINF:-1 tvg-id="QuangNamTV.vn@SD" tvg-logo="https://i.imgur.com/uWiOoVg.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral" catchup="default" catchup-source="https://freem3u.xyz/api/live/play.m3u8?vid=80&utc={utc}&lutc={lutc}" catchup-days="1",Quang Nam TV [FHD]
+#EXTINF:-1 tvg-id="QuangNamTV.vn@SD" tvg-logo="https://i.imgur.com/uWiOoVg.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Quang Nam TV [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=80
 #EXTINF:-1 tvg-id="QuangNgaiTV.vn@SD" tvg-logo="https://i.imgur.com/QckiN3H.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Quảng Ngãi TV1 [FHD]
 https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
@@ -174,8 +174,6 @@ https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1 tvg-id="TayNinhTV.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh%20HD/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Tây Ninh TV [HD]
 https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
 #EXTINF:-1 tvg-id="VietnamToday.vn@HD" tvg-logo="https://i.imgur.com/xW9rY7s.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Vietnam Today [FHD]
-https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
-#EXTINF:-1 tvg-id="VietnamToday.vn@HD" tvg-logo="https://i.imgur.com/xW9rY7s.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",Vietnam Today [FHD] (fonte 2)
 https://live.tvon.vn/s8/hls/vntoday/index.m3u8
 #EXTINF:-1 tvg-id="VTV1.vn@HD" tvg-logo="https://i.imgur.com/vZYlGIW.png" tvg-type="live" group-title="🇻🇳 Vietnã | Geral",VTV1 HD [FHD]
 https://dethich.pw/vtv1/index.m3u8

@@ -19,12 +19,12 @@ https://jmp2.uk/plu-5f4fed840a2764000720d966.m3u8
 https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 #EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-type="live" group-title="🇲🇽 México | Música",TeleHit [FHD]
 http://186.148.196.100:8000/play/a01s
-#EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-type="live" group-title="🇲🇽 México | Música",TeleHit [FHD] (fonte 2)
-https://cdnbarinas.tvzamora.com/telehit/index.m3u8
-#EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-type="live" group-title="🇲🇽 México | Música",TeleHit [SD] (fonte 3)
+#EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-type="live" group-title="🇲🇽 México | Música",TeleHit [SD] (fonte 2)
 http://200.115.120.1:8000/play/ca048/index.m3u8
 #EXTINF:-1 tvg-id="TelehitMusica.mx@SD" tvg-logo="https://i.imgur.com/CofYjWh.png" tvg-type="live" group-title="🇲🇽 México | Música",Telehit Musica
 http://190.61.55.34:2401/play/a06t/index.m3u8
+#EXTINF:-1 tvg-id="Teleritmo.mx@SD" tvg-logo="https://i.imgur.com/AAlSJfz.png" tvg-type="live" group-title="🇲🇽 México | Música",Teleritmo [HD]
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Música",TikTok Radio en Español [HD]
 https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8
 #EXTINF:-1 tvg-id="VisionTelevision.mx@SD" tvg-logo="https://i.imgur.com/HV5tgcM.png" tvg-type="live" group-title="🇲🇽 México | Música",Visión Televisión [HD]
@@ -129,9 +129,7 @@ http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 http://45.5.57.58:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" tvg-type="live" group-title="🇲🇽 México | Comédia",Distrito Comedia [FHD] (fonte 3)
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" tvg-type="live" group-title="🇲🇽 México | Comédia",Distrito Comedia [FHD] (fonte 4)
-https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
-#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" tvg-type="live" group-title="🇲🇽 México | Comédia",Distrito Comedia [HD] (fonte 5)
+#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" tvg-type="live" group-title="🇲🇽 México | Comédia",Distrito Comedia [HD] (fonte 4)
 https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-type="live" group-title="🇲🇽 México | Comédia",FailArmy [HD]
 https://jmp2.uk/plu-5ebaccf1734aaf0007142c86.m3u8
@@ -141,6 +139,8 @@ https://failarmy-international-mx.samsung.wurl.tv/playlist.m3u8
 https://distributionsjustepourrire-justforlaughsgags-1-mx.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Tastemade.us@US" tvg-logo="https://i.imgur.com/xP7Ehn8.png" tvg-type="live" group-title="🇲🇽 México | Culinária",Tastemade [HD]
 https://jmp2.uk/plu-5f998c1fc54853000797bacd.m3u8
+#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" tvg-type="live" group-title="🇲🇽 México | Cultura",Canal Once [FHD]
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="Capital21.mx@SD" tvg-logo="https://i.imgur.com/8ign49i.png" tvg-type="live" group-title="🇲🇽 México | Cultura",Capital 21 [FHD]
 https://video.cdmx.gob.mx/redes/stream.m3u8
 #EXTINF:-1 tvg-id="ElSonorense.mx@SD" tvg-logo="https://i.imgur.com/aKvPd4g.jpg" tvg-type="live" group-title="🇲🇽 México | Cultura",El Sonorense [FHD]
@@ -187,8 +187,6 @@ https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 https://5ca3e84a76d30.streamlock.net/uacj/videouacj/playlist.m3u8
 #EXTINF:-1 tvg-id="UnisonTV.mx@SD" tvg-logo="https://i.imgur.com/7ixWRId.png" tvg-type="live" group-title="🇲🇽 México | Educação",Unison TV [FHD]
 https://stream.unison.mx/hls/unisontvatem.m3u8
-#EXTINF:-1 tvg-id="AyMSports.mx@SD" tvg-logo="https://i.imgur.com/yu3Bpbd.png" tvg-type="live" group-title="🇲🇽 México | Esportes",AyM Sports [FHD]
-http://168.196.127.137:6001/play/a06v/index.m3u8
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" tvg-type="live" group-title="🇲🇽 México | Esportes",Azteca Deportes Network [HD]
 https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" tvg-type="live" group-title="🇲🇽 México | Esportes",Azteca Deportes Network [HD] (fonte 2)
@@ -197,9 +195,7 @@ http://38.194.226.190:8000/play/a02r/index.m3u8
 http://186.33.57.100:8000/play/a1x4/index.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-type="live" group-title="🇲🇽 México | Esportes",Claro Sports [FHD]
 http://45.171.64.30:6060/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-type="live" group-title="🇲🇽 México | Esportes",Claro Sports [FHD] (fonte 2)
-http://168.196.127.137:6001/play/a08r/index.m3u8
-#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-type="live" group-title="🇲🇽 México | Esportes",Claro Sports [HD] (fonte 3)
+#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-type="live" group-title="🇲🇽 México | Esportes",Claro Sports [HD] (fonte 2)
 #EXTVLCOPT:http-referrer=https://www.clarosports.com/
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" tvg-type="live" group-title="🇲🇽 México | Esportes",FIFA+
@@ -234,8 +230,6 @@ http://200.115.120.1:8000/play/ca82266/index.m3u8
 https://streaming.alwaysdata.net/tudn.php
 #EXTINF:-1 tvg-id="TVCuatro43.mx@SD" tvg-logo="https://i.imgur.com/Of044Jx.png" tvg-type="live" group-title="🇲🇽 México | Esportes",TV Cuatro 4.3 [FHD]
 https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8
-#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-type="live" group-title="🇲🇽 México | Estilo de vida",Discovery Home & Health Latin America [FHD]
-https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-type="live" group-title="🇲🇽 México | Estilo de vida",Discovery Home & Health Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="PlutoTVEstilodeVida.us@LatAm" tvg-logo="https://i.imgur.com/SNfys9r.png" tvg-type="live" group-title="🇲🇽 México | Estilo de vida",Pluto TV Estilo de Vida
@@ -249,14 +243,12 @@ https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 tvg-id="AzCinema.mx@SD" tvg-logo="https://i.imgur.com/B5UN7C8.png" tvg-type="live" group-title="🇲🇽 México | Filmes",Az Cinema [FHD]
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [HD]
-http://168.196.127.137:6001/play/a08o/index.m3u8
-#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [HD] (fonte 2)
 http://200.115.120.1:8000/play/ca129/index.m3u8
-#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [HD] (fonte 3)
+#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [HD] (fonte 2)
 http://206.135.11.174:8010/play/a0lq/index.m3u8
-#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [HD] (fonte 4)
+#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [HD] (fonte 3)
 https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
-#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [SD] (fonte 5)
+#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-type="live" group-title="🇲🇽 México | Filmes",CineLatino [SD] (fonte 4)
 http://200.115.96.61:9090/play/a0i5/index.m3u8
 #EXTINF:-1 tvg-id="ClaroCinema.mx@SD" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" tvg-type="live" group-title="🇲🇽 México | Filmes",Claro Cinema [FHD]
 http://45.171.64.30:6060/play/a039/index.m3u8
@@ -266,9 +258,7 @@ http://158.172.217.18:8000/play/a00d/index.m3u8
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-logo="https://i.imgur.com/aksM8pa.png" tvg-type="live" group-title="🇲🇽 México | Filmes",De Pelicula Latin America [FHD] (fonte 2)
 http://38.19.41.46:8081/DEPELICULA/index.m3u8
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-logo="https://i.imgur.com/aksM8pa.png" tvg-type="live" group-title="🇲🇽 México | Filmes",De Pelicula Latin America [FHD] (fonte 3)
-https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-logo="https://i.imgur.com/aksM8pa.png" tvg-type="live" group-title="🇲🇽 México | Filmes",De Pelicula Latin America [HD] (fonte 4)
+#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-logo="https://i.imgur.com/aksM8pa.png" tvg-type="live" group-title="🇲🇽 México | Filmes",De Pelicula Latin America [HD] (fonte 3)
 http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD" tvg-logo="https://i.imgur.com/MMhSmDK.png" tvg-type="live" group-title="🇲🇽 México | Filmes",De Pelicula Plus [FHD]
 http://200.115.120.1:8000/play/ca030/index.m3u8
@@ -282,8 +272,6 @@ http://200.229.147.210:9999/play/a00k/index.m3u8
 http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-id="GoldenPremier2.mx@SD" tvg-logo="https://i.imgur.com/GBlvQBI.png" tvg-type="live" group-title="🇲🇽 México | Filmes",Golden Premier 2 [FHD] (fonte 2)
 http://200.229.147.210:9999/play/a00l/index.m3u8
-#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-logo="https://i.imgur.com/H3PzGZW.png" tvg-type="live" group-title="🇲🇽 México | Filmes",MultiPremier [FHD]
-http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-logo="https://i.imgur.com/pw4NZK1.png" tvg-type="live" group-title="🇲🇽 México | Filmes",MyTime Movie Network Mexico [HD]
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVALaMexicana.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png" tvg-type="live" group-title="🇲🇽 México | Filmes",Pluto TV A La Mexicana
@@ -380,8 +368,6 @@ https://stream-207963.castr.net/65313d270e749722b6474684/live_0424eb20dfbf11ee82
 https://stream-207963.castr.net/65313d270e749722b6474684/live_0bd65ed0dfbf11ee848c53d8a686e201/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Canal13Puebla.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" tvg-type="live" group-title="🇲🇽 México | Geral",Canal 13 Puebla [HD]
 https://stream-207963.castr.net/65313d270e749722b6474684/live_19c1e870dfbf11eeadd41749c3286f4a/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="Canal13Tabasco.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" tvg-type="live" group-title="🇲🇽 México | Geral",Canal 13 Tabasco [HD]
-https://stream-207963.castr.net/65313d270e749722b6474684/live_185f5f10888711ee83e2f144889e3879/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Canal13Tapachula.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" tvg-type="live" group-title="🇲🇽 México | Geral",Canal 13 Tapachula [HD]
 https://stream-207963.castr.net/65313d270e749722b6474684/live_2b589fc0dfbf11ee9ce13534ca2a46c3/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-logo="https://i.imgur.com/PAvnVN9.png" tvg-type="live" group-title="🇲🇽 México | Geral",Canal 26 [FHD]
@@ -413,8 +399,6 @@ http://45.5.118.152:8000/play/a03i/index.m3u8
 https://stream.oursnetworktv.com/latin/juarez50/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Geral",Canal 6 CdMX [HD]
 https://jmp2.uk/plu-652e91fd6208700008dcaf7b.m3u8
-#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" tvg-type="live" group-title="🇲🇽 México | Geral",Canal Once [FHD]
-https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Geral",Captain Tsubasa
 https://jmp2.uk/plu-64666345f3f5b1000882bfb4.m3u8
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD" tvg-logo="https://i.imgur.com/oFeCIeD.png" tvg-type="live" group-title="🇲🇽 México | Geral",CB TV Michoacan [HD]
@@ -452,14 +436,12 @@ http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 #EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [FHD] (fonte 2)
 http://38.19.41.46:8081/MTV/index.m3u8
 #EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [FHD] (fonte 3)
-http://168.196.127.137:6001/play/a06y/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [FHD] (fonte 4)
 http://181.224.200.5:2277/play/a0do/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [FHD] (fonte 5)
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [FHD] (fonte 4)
 http://190.121.140.222:8081/GOLDEN/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [HD] (fonte 6)
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [HD] (fonte 5)
 http://138.121.15.230:9002/GOLDEN/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [HD] (fonte 7)
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden [HD] (fonte 6)
 https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden Edge [FHD]
 http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
@@ -468,10 +450,6 @@ http://38.19.41.46:8081/GOLDENEDGE/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden Edge [FHD] (fonte 3)
 http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden Edge [FHD] (fonte 4)
-http://168.196.127.137:6001/play/a09p/index.m3u8
-#EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden Edge [FHD] (fonte 5)
-http://181.78.12.119:16123/play/ch47/index.m3u8
-#EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden Edge [FHD] (fonte 6)
 http://181.224.200.5:2277/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" tvg-type="live" group-title="🇲🇽 México | Geral",Golden Plus [FHD]
 http://45.5.118.152:8000/play/a03p/index.m3u8
@@ -527,9 +505,7 @@ https://jmp2.uk/plu-69b32974814d27f4aed90fdd.m3u8
 https://jmp2.uk/plu-69fcaa88e022927e1c94c533.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Geral",MasterChef Colombia
 https://jmp2.uk/plu-69fcaa71ea95ffff0987f555.m3u8
-#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" tvg-type="live" group-title="🇲🇽 México | Geral",MC [FHD]
-http://168.196.127.137:6001/play/a070/index.m3u8
-#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" tvg-type="live" group-title="🇲🇽 México | Geral",MC [HD] (fonte 2)
+#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" tvg-type="live" group-title="🇲🇽 México | Geral",MC [HD]
 http://45.5.118.152:8000/play/a03r/index.m3u8
 #EXTINF:-1 tvg-id="MexiquenseTV.mx@SD" tvg-logo="https://i.imgur.com/iVfzakA.png" tvg-type="live" group-title="🇲🇽 México | Geral",Mexiquense TV [FHD]
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
@@ -635,8 +611,6 @@ https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 https://jmp2.uk/plu-63d2c140c111bc0008cb890b.m3u8
 #EXTINF:-1 tvg-id="Telemax.mx@XEWHTDT" tvg-logo="https://i.imgur.com/klhTyDU.png" tvg-type="live" group-title="🇲🇽 México | Geral",Telemax (XEWH-TDT) [FHD]
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
-#EXTINF:-1 tvg-id="Teleritmo.mx@SD" tvg-logo="https://i.imgur.com/AAlSJfz.png" tvg-type="live" group-title="🇲🇽 México | Geral",Teleritmo [HD]
-https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Geral",The Walking Dead by AMC
 https://jmp2.uk/plu-678aa0b3680721c77c5035dd.m3u8
 #EXTINF:-1 tvg-id="TlaxcalaTV.mx@SD" tvg-logo="https://i.imgur.com/5vaEhfy.png" tvg-type="live" group-title="🇲🇽 México | Geral",Tlaxcala Televisión [SD]
@@ -689,6 +663,8 @@ http://190.93.224.42/UNIVISION/index.m3u8
 http://15.204.246.24:8080/UnivisionHD/index.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" tvg-type="live" group-title="🇲🇽 México | Geral",Univision Latin America [FHD] (fonte 3)
 http://138.121.15.230:9002/UNIVISION/index.m3u8
+#EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" tvg-type="live" group-title="🇲🇽 México | Geral",Univision Latin America [HD] (fonte 4)
+https://streaming.onnethn.com/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Geral",Untold Stories of the ER
 https://jmp2.uk/plu-678533155e0e6a000828cd48.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-type="live" group-title="🇲🇽 México | Geral",Vive Kanal D Drama [HD]

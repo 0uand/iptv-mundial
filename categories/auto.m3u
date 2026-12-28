@@ -9,16 +9,10 @@ https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
 http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",Discovery Turbo Latin America [FHD]
 http://38.134.250.110:8000/play/a01y/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",Discovery Turbo Latin America [FHD] (fonte 2)
-https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",Discovery Turbo Latin America Brazil [HD]
-https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="FierroaFondoTV.us@SD" tvg-logo="https://pbs.twimg.com/profile_images/1903618079696773120/maQJpd9__400x400.jpg" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",Fierro a Fondo TV [FHD]
 http://45.70.201.81:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="InTrouble.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/28ebc4a6-cfda-4bb1-9b9c-14e2c3da67a8/InTrouble_portraitOrange.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",INTROUBLE [FHD]
 https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-logo="https://i.imgur.com/v4kj8pI.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",Motorvision [FHD]
-https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCars.us@SD" tvg-logo="https://i.imgur.com/Tm3VFmq.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",Pluto TV Cars
 https://jmp2.uk/plu-5812b3a4249444e05d09cc46.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us@SD" tvg-logo="https://i.imgur.com/jguTO8E.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Automotivo",POWERNATION [FHD]
@@ -37,10 +31,6 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCars.us@CA" tvg-logo="https://i.imgur.com/Tm3VFmq.png" tvg-type="live" group-title="🇨🇦 Canadá | Automotivo",Pluto TV Cars
 https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
-#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-logo="https://i.imgur.com/v4kj8pI.png" tvg-type="live" group-title="🇩🇪 Alemanha | Automotivo",Motorvision (1080i)
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
-#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-logo="https://i.imgur.com/v4kj8pI.png" tvg-type="live" group-title="🇩🇪 Alemanha | Automotivo",Motorvision TV [FHD]
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
 #EXTINF:-1 tvg-id="MotorvisionPlus.de@SD" tvg-logo="https://i.imgur.com/5cs5GkJ.png" tvg-type="live" group-title="🇩🇪 Alemanha | Automotivo",Motorvision+ [HD]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-logo="https://i.imgur.com/ebf2uc7.png" tvg-type="live" group-title="🇫🇷 França | Automotivo",Automoto la chaine [HD]
@@ -61,21 +51,19 @@ https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8
 https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
 #EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-logo="https://i.imgur.com/4qtR66S.png" tvg-type="live" group-title="🇵🇱 Polônia | Automotivo",TVN Turbo [HD]
 http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s159108_ld_h15_aa.png?lock=720x540" tvg-type="live" group-title="🇮🇳 Índia | Automotivo",Discovery Turbo [SD]
+http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1 tvg-id="Avto24.ru@SD" tvg-logo="https://i.imgur.com/GXSXmN2.png" tvg-type="live" group-title="🇷🇺 Rússia | Automotivo",Avto24 [SD]
-https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Avto24.ru@SD" tvg-logo="https://i.imgur.com/GXSXmN2.png" tvg-type="live" group-title="🇷🇺 Rússia | Automotivo",Avto24 [SD] (fonte 2)
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 tvg-id="AutoPlus.ru@SD" tvg-logo="https://i.imgur.com/sVc8cFt.png" tvg-type="live" group-title="🇷🇺 Rússia | Automotivo",Авто Плюс [SD]
 http://31.148.48.15/Avto_Plus/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenAutoGid.ru@HD" tvg-logo="https://i.imgur.com/qpe8L27.png" tvg-type="live" group-title="🇷🇺 Rússia | Automotivo",Сити Эдем АвтоГид
 https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-logo="https://i.imgur.com/v4kj8pI.png" tvg-type="live" group-title="🇳🇿 Nova Zelândia | Automotivo",Motorvision.TV
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01329-otterainc-motorvisionnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us@SD" tvg-logo="https://i.imgur.com/jguTO8E.png" tvg-type="live" group-title="🇳🇿 Nova Zelândia | Automotivo",PowerNation [FHD]
 https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AvtoradioUkraine.ua@SD" tvg-logo="https://i.imgur.com/4m6ZnU3.png" tvg-type="live" group-title="🇺🇦 Ucrânia | Automotivo",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=avtoradio_fm
+http://138.201.201.47/playlist.php?id=avtoradio_fm
 #EXTINF:-1 tvg-id="100AutoMotoTV.bg@SD" tvg-logo="https://i.imgur.com/SZtJfOG.png" tvg-type="live" group-title="🇧🇬 Bulgária | Automotivo",100% Auto Moto TV [SD]
 http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
 #EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-logo="https://i.imgur.com/mudXVT8.png" tvg-type="live" group-title="🇭🇷 Croácia | Automotivo",Shift TV [FHD]

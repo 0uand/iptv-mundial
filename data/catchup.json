@@ -1,4 +1,10 @@
 {
+"https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8": {
+"type": "default",
+"source": "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8?utc={utc}&lutc={lutc}",
+"days": 1,
+"server": "nginx/1.30.8"
+},
 "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8": {
 "type": "default",
 "source": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8?utc={utc}&lutc={lutc}",
@@ -10,6 +16,18 @@
 "source": "https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
 "server": "nginx"
+},
+"https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion": {
+"type": "flussonic",
+"source": "",
+"days": 3,
+"server": "nginx/1.14.1"
+},
+"https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8": {
+"type": "flussonic",
+"source": "",
+"days": 3,
+"server": "nginx/1.14.1"
 },
 "https://www.desde-paraguay.com/pro.m3u8": {
 "type": "flussonic",
@@ -23,15 +41,21 @@
 "days": 3,
 "server": "nginx"
 },
-"https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8": {
-"type": "default",
-"source": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8?utc={utc}&lutc={lutc}",
-"days": 1,
-"server": "nginx"
+"https://live.larivision.net/livelan/live.m3u8": {
+"type": "flussonic",
+"source": "",
+"days": 3,
+"server": "cloudflare"
 },
 "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8": {
 "type": "default",
 "source": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8?utc={utc}&lutc={lutc}",
+"days": 1,
+"server": "nginx"
+},
+"https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8": {
+"type": "default",
+"source": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
 "server": "nginx"
 },
@@ -40,6 +64,12 @@
 "source": "https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
 "server": "nginx"
+},
+"https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8": {
+"type": "default",
+"source": "https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8?utc={utc}&lutc={lutc}",
+"days": 1,
+"server": ""
 },
 "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8": {
 "type": "default",
@@ -50,12 +80,6 @@
 "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8": {
 "type": "default",
 "source": "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8?utc={utc}&lutc={lutc}",
-"days": 1,
-"server": ""
-},
-"https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8": {
-"type": "default",
-"source": "https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
 "server": ""
 },
@@ -83,11 +107,11 @@
 "days": 1,
 "server": "nginx"
 },
-"https://freem3u.xyz/api/live/play.m3u8?vid=109": {
-"type": "default",
-"source": "https://freem3u.xyz/api/live/play.m3u8?vid=109&utc={utc}&lutc={lutc}",
-"days": 1,
-"server": "nea-cdn-sw"
+"https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8": {
+"type": "flussonic",
+"source": "",
+"days": 3,
+"server": "streamer 24.06"
 },
 "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3u8": {
 "type": "default",
@@ -95,23 +119,17 @@
 "days": 1,
 "server": "sdn/1.0"
 },
-"https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)": {
-"type": "default",
-"source": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)?utc={utc}&lutc={lutc}",
-"days": 1,
-"server": ""
-},
 "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8": {
 "type": "default",
 "source": "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
 "server": "amazons3"
 },
-"https://5e2b3e3114872.streamlock.net:1443/lozlive/smil:lozlive/playlist.m3u8": {
-"type": "flussonic",
-"source": "",
-"days": 3,
-"server": "nginx/1.24.0 (ubuntu)"
+"https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)": {
+"type": "default",
+"source": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)?utc={utc}&lutc={lutc}",
+"days": 1,
+"server": ""
 },
 "https://d2eanln3bsfb0d.cloudfront.net/nlpo/clr-nlpo/rtvmeppel/index.m3u8": {
 "type": "default",
@@ -143,17 +161,23 @@
 "days": 3,
 "server": "nginx"
 },
-"https://freem3u.xyz/api/live/play.m3u8?vid=190": {
+"https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8": {
 "type": "default",
-"source": "https://freem3u.xyz/api/live/play.m3u8?vid=190&utc={utc}&lutc={lutc}",
+"source": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
-"server": "bks400httpserver"
+"server": "ersrv"
 },
-"https://freem3u.xyz/api/live/play.m3u8?vid=80": {
+"https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8": {
 "type": "default",
-"source": "https://freem3u.xyz/api/live/play.m3u8?vid=80&utc={utc}&lutc={lutc}",
+"source": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8?utc={utc}&lutc={lutc}",
 "days": 1,
-"server": "bks400httpserver"
+"server": "ersrv"
+},
+"https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8": {
+"type": "flussonic",
+"source": "",
+"days": 3,
+"server": "nginx"
 },
 "https://stream-live.lrt.lt/klasika/master.m3u8": {
 "type": "default",

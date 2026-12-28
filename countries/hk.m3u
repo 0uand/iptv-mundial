@@ -5,8 +5,12 @@ http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 #EXTINF:-1 tvg-id="KIX.hk@SD" tvg-logo="https://i.imgur.com/zWcUAdb.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Entretenimento",KIX [FHD]
 https://freem3u.xyz/api/live/play.m3u8?vid=9901
+#EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" tvg-logo="https://i.imgur.com/yNPdhWu.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Entretenimento",now Chinese Drama Channel
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-id="BSTV.hk@SD" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Compras",耀才財經台 [SD]
 http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
+#EXTINF:-1 tvg-id="CelestialClassicMovies.hk@SD" tvg-logo="https://i.imgur.com/1VhXilw.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",Celestial Classic Movies
+http://70.39.201.210/gatt?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-id="CelestialMovies.hk@SD" tvg-logo="https://i.imgur.com/Mb5ssnu.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",Celestial Movies (576i)
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-logo="https://i.imgur.com/laGiFM1.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",Mei Ah Movie Channel [FHD]
@@ -15,15 +19,29 @@ http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-logo="https://i.imgur.com/laGiFM1.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",Mei Ah Movie Channel [FHD] (fonte 3)
 http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk@SD" tvg-logo="https://i.imgur.com/3BnztrM.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",now Baogu Movies
+http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk@SD" tvg-logo="https://i.imgur.com/d2atGOi.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",now Baogu Superstars
+http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 tvg-id="Thrill.hk@SD" tvg-logo="https://i.imgur.com/Y282owj.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Filmes",Thrill [SD]
 https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 #EXTINF:-1 tvg-id="GoldenJade.hk@SD" tvg-logo="https://i.imgur.com/lPYxsUr.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Geral",Golden Jade [FHD]
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
+#EXTINF:-1 tvg-id="HOY77.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Geral",HOY 77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
+#EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Geral",ViuTV
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv
 #EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Geral",ViuTV (1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-id="ViuTVsix.hk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Geral",ViuTVsix
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-id="BloombergTV.us@Asia" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Negócios",Bloomberg TV Asia [HD]
 https://bloomberg.com/media-manifest/streams/asia.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@AsiaLiveEvent" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Negócios",Bloomberg TV Asia Live Event [HD]
 https://bloomberg.com/media-manifest/streams/asia-event.m3u8
+#EXTINF:-1 tvg-id="HOY76.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Negócios",HOY 76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
+#EXTINF:-1 tvg-id="HOY78.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Notícias",HOY 78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk@SD" tvg-logo="https://i.imgur.com/mt4h3VO.png" tvg-type="live" group-title="🇭🇰 Hong Kong | Notícias",凤凰资讯 [HD]
 http://php.17186.eu.org/phtv/fhzx.m3u8

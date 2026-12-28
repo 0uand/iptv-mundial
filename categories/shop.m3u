@@ -59,7 +59,9 @@ https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
 #EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Compras",Shop LC [FHD] (fonte 4)
 https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
-#EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Compras",Shop LC [SD] (fonte 5)
+#EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Compras",Shop LC [FHD] (fonte 5)
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/index.m3u8
+#EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-type="live" group-title="🇺🇸 Estados Unidos | Compras",Shop LC [SD] (fonte 6)
 https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8
 #EXTINF:-1 tvg-id="TeaTV.vn@SD" tvg-logo="https://i.imgur.com/WorbnyD.jpg" tvg-type="live" group-title="🇺🇸 Estados Unidos | Compras",Tea TV [HD]
 https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
@@ -89,8 +91,6 @@ https://master.tucableip.com/redtvshop/index.m3u8
 https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TSC.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png" tvg-type="live" group-title="🇨🇦 Canadá | Compras",Today's Shopping Choice (TSC) [HD]
 https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
-#EXTINF:-1 tvg-id="123tv.de@SD" tvg-logo="https://i.imgur.com/slSUDNX.png" tvg-type="live" group-title="🇩🇪 Alemanha | Compras",1-2-3 TV [SD]
-https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 tvg-id="Handystar.de@SD" tvg-logo="https://i.imgur.com/oMIygVf.png" tvg-type="live" group-title="🇩🇪 Alemanha | Compras",Handystar [SD]
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
 #EXTINF:-1 tvg-id="HSE.de@SD" tvg-logo="https://i.imgur.com/IecRNCk.png" tvg-type="live" group-title="🇩🇪 Alemanha | Compras" catchup="default" catchup-source="https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8?utc={utc}&lutc={lutc}" catchup-days="1",HSE [FHD]
@@ -147,8 +147,6 @@ https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
 #EXTINF:-1 tvg-id="NSHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/Q9xsDQo.png" tvg-type="live" group-title="🇰🇷 Coreia do Sul | Compras",NS Home Shopping [HD]
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-#EXTINF:-1 tvg-id="NSShopPlus.kr@SD" tvg-logo="https://i.imgur.com/7KmXNci.png" tvg-type="live" group-title="🇰🇷 Coreia do Sul | Compras",NS Shop Plus [HD]
-https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 #EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-logo="https://i.imgur.com/Hq3yjqA.png" tvg-type="live" group-title="🇰🇷 Coreia do Sul | Compras",Shinsegae Shopping TV [HD]
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ShoppingNT.kr@SD" tvg-logo="https://i.imgur.com/BgbJp5X.png" tvg-type="live" group-title="🇰🇷 Coreia do Sul | Compras",Shopping NT [HD]
@@ -157,10 +155,6 @@ https://live.shoppingntmall.com/live/10011.m3u8
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
 #EXTINF:-1 tvg-id="ExpoChannel.au@SD" tvg-logo="https://i.imgur.com/2KzCShW.png" tvg-type="live" group-title="🇦🇺 Austrália | Compras",Expo Channel [SD]
 https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
-#EXTINF:-1 tvg-id="TVSN.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" tvg-type="live" group-title="🇦🇺 Austrália | Compras",TVSN [FHD]
-https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8
-#EXTINF:-1 tvg-id="TVSNBeauty.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" tvg-type="live" group-title="🇦🇺 Austrália | Compras",TVSN Beauty [FHD]
-https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8
 #EXTINF:-1 tvg-id="HighTV.gr@SD" tvg-logo="https://i.imgur.com/8gHuwt7.png" tvg-type="live" group-title="🇬🇷 Grécia | Compras",High TV [HD]
 http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8
 #EXTINF:-1 tvg-id="FengshangShoppingChannel.cn@SD" tvg-logo="https://i.imgur.com/WNhfnUR.png" tvg-type="live" group-title="🇨🇳 China | Compras",风尚购物 [FHD]

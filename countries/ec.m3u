@@ -96,8 +96,6 @@ http://181.78.211.244:8000/play/a0a2/index.m3u8
 http://186.33.57.100:8000/play/a19i/index.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Gamavisión [HD]
 https://stream.esradioecuador.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="GM7Digital.ec@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg" tvg-type="live" group-title="🇪🇨 Equador | Geral",GM7 Digital
-https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-logo="https://i.imgur.com/koMQZNX.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Hechos Ecuador [FHD]
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 #EXTINF:-1 tvg-id="LoretoTV.ec@SD" tvg-logo="https://i.imgur.com/3qGSAT3.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Loreto TV [HD]
@@ -120,8 +118,6 @@ https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 https://stream.oromar.tv/hls/camriva/index.m3u8
 #EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-logo="https://i.imgur.com/XyBKaXI.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Planeta Channel
 https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
-#EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Plus TV [HD]
-https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-logo="https://i.imgur.com/CYldC2R.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Puruwa TV [FHD]
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedTVEVentanas.ec@SD" tvg-logo="https://i.imgur.com/Pzf2ZAW.png" tvg-type="live" group-title="🇪🇨 Equador | Geral",Red TVE Ventanas [SD]
@@ -186,6 +182,6 @@ https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="MarioPintoTV.ec@SD" tvg-logo="https://i.imgur.com/9rU6yWo.jpg" tvg-type="live" group-title="🇪🇨 Equador | Notícias",Mario Pinto TV [HD]
 https://eu1.servers10.com:8081/8028/index.m3u8
 #EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-type="live" group-title="🇪🇨 Equador | Notícias",RTU [FHD]
-https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
-#EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-type="live" group-title="🇪🇨 Equador | Notícias",RTU [FHD] (fonte 2)
 http://186.33.57.100:8000/play/a22c/index.m3u8
+#EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-type="live" group-title="🇪🇨 Equador | Notícias",RTU [FHD] (fonte 2)
+https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
